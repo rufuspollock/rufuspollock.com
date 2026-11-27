@@ -103,14 +103,14 @@ To give a couple of specific examples:
 
 ### CKAN
 
-There are now more than 30 CKAN instances world-wide -- see the (still incomplete) list at http://wiki.ckan.net/Instances. In the last 9 months specifically we’ve helped set up several new 'official' government or institutional data catalogs using CKAN, for example the IATI (International Aid Transparency Initiative) Registry http://iatiregistry.org/, for the Helsinki Region http://data.hri.fi/ and for Greater Manchester in the UK http://datagm.org.uk/.
+There are now more than 30 CKAN instances world-wide -- see the (still incomplete) list at http://wiki.ckan.org/Instances. In the last 9 months specifically we’ve helped set up several new 'official' government or institutional data catalogs using CKAN, for example the IATI (International Aid Transparency Initiative) Registry http://iatiregistry.org/, for the Helsinki Region http://data.hri.fi/ and for Greater Manchester in the UK http://datagm.org.uk/.
 
-In addition there a large number of community instances that have been set up, often with our help with many of these now containing hundreds of datasets. There has also been growth in existing instances with http://ckan.net/, our main community instance, now having nearly 2000 data packages. The community has also grown in significant ways with CKAN now adopted as official registry for Linked Open Data by the maintainers of the LOD cloud.
+In addition there a large number of community instances that have been set up, often with our help with many of these now containing hundreds of datasets. There has also been growth in existing instances with http://ckan.org/, our main community instance, now having nearly 2000 data packages. The community has also grown in significant ways with CKAN now adopted as official registry for Linked Open Data by the maintainers of the LOD cloud.
 
 Insert image:
 
 http://iatiregistry.org/
-http://ckan.net/stats
+http://ckan.org/stats
 
 
 ### Open Government Data Camp and Open Government Data

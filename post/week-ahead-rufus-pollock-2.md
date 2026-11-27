@@ -40,6 +40,6 @@ wordpress:
 [BibServer]: http://bibserver.okfn.org/
 [OpenBiblio work]: http://openbiblio.org/
 [ckanjs]: http://github.com/okfn/ckanjs
-[DataDeck]: http://wiki.ckan.net/DataDeck
+[DataDeck]: http://wiki.ckan.org/DataDeck
 
 

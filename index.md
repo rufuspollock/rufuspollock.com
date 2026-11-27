@@ -39,7 +39,7 @@ Creating the systems and technologies that support collective understanding, fro
 
 Examples:
 
-- https://ckan.net/
+- https://ckan.org/
 - https://flowershow.app/
 - https://datahub.io/
 

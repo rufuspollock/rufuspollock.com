@@ -28,8 +28,8 @@ There's a quick getting started section below (also see [the docs][doc]).
 
 This release brings substantial improvements to the download functionality of datapkg including support for extending the download system via [plugins][plugins]. The full changelog below has more details and here's an example of the new download system being used to download material selectively from the [COFOG package][cofog] on [CKAN][].
 
-[cofog]: http://ckan.net/package/cofog
-[CKAN]: http://ckan.net/
+[cofog]: http://ckan.org/package/cofog
+[CKAN]: http://ckan.org/
 
 [plugins]: http://packages.python.org/datapkg/extending.html
 

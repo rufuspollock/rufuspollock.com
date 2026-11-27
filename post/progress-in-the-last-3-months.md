@@ -34,7 +34,7 @@ As part of my Shuttleworth Fellowship I'm preparing quarterly reports on what I'
   * [CKAN (software)][ckan], [datapkg][] and [Comprehensive Knowledge Archive Network (CKAN.net)][ckan.net]
     * [Major release of CKAN (v1.2)][ckan-v1.2]
     * [Major datapkg release (v0.7)][datapkg-release] (my coding)
-    * http://ckan.net/ reaches 1550 packages
+    * http://ckan.org/ reaches 1550 packages
   * [Open Data Manual][open-data-manual] - [Open Data Manual sprint in Berlin (Oct 2010)][open-data-manual-sprint]
   * [Annotation Toolkit][annotator]
   * [Open Shakespeare][open-shakespeare] meetups
@@ -48,7 +48,7 @@ As part of my Shuttleworth Fellowship I'm preparing quarterly reports on what I'
 [annotator]: http://rufuspollock.org/2010/11/11/open-source-annotation-toolkit-for-inline-online-web-annotation/
 [biblio-release]: http://blog.okfn.org/2010/11/23/milestone-for-open-bibliographic-data-british-library-release-3-million-records/
 [biblio-workshop-berlin]: http://blog.okfn.org/2010/08/17/workshop-on-open-bibliographic-data-and-the-public-domain/
-[ckan.net]: http://ckan.net/
+[ckan.net]: http://ckan.org/
 [ckan]: http://ckan.org/
 [ckan-v1.2]: http://blog.okfn.org/2010/11/30/ckan-v12-released-together-with-datapkg-v07/
 [datapkg]: http://okfn.org/projects/datapkg/

@@ -15,7 +15,7 @@ wordpress:
 
 Yesterday, in a speech on ["Building Britainâ€™s Digital Future"](http://www.number10.gov.uk/Page22897), UK Prime Minister Gordon Brown announced wide-ranging plans to open up UK government data. In addition to a general promise to extend the existing commitments to "make public data public" the PM announced:
 
-  * The opening up of a large and important set of transport data (the [NaPTAN dataset](http://ckan.net/package/naptan))
+  * The opening up of a large and important set of transport data (the [NaPTAN dataset](http://ckan.org/package/naptan))
   * A commitment to open up a significant amount of Ordnance Survey data from the 1st April (though details of which datasets not yet specified)
   * By the Autumn an online e-"domesday" book giving "an inventory of all non-personal datasets held by departments and arms-length bodies
   * A new "institute" for web science headed by Tim Berners-Lee and Nigel Shadbolt and with an initial Â£30m in funding

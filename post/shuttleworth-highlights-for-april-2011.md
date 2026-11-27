@@ -59,7 +59,7 @@ As part of my Shuttleworth Fellowship I'm preparing monthly highlights of Fellow
 [challenge]: http://blog.okfn.org/2011/04/05/announcing-the-open-data-challenge-a-pan-european-open-data-competition/
 
 [ckan]: http://ckan.org/
-[ckan.net]: http://ckan.net/
+[ckan.net]: http://ckan.org/
 [ckan-blog]: http://ckan.org/blog/
 [ckan-preview]: http://ckan.org/2011/03/29/improved-resource-preview/
 

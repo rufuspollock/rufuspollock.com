@@ -76,7 +76,7 @@ As part of my Shuttleworth Fellowship I'm preparing quarterly reports on what I'
 [yourtopia]: http://yourtopia.net/
 [yourtopia-blog]: http://blog.okfn.org/2011/01/12/introducing-yourtopianet/
 
-[econ-ckan]: http://wiki.ckan.net/Guide_Economics
+[econ-ckan]: http://wiki.ckan.org/Guide_Economics
 
 [annotator]: http://okfn.org/projects/annotator
 [annotateit]: http://annotateit.org/
@@ -85,10 +85,10 @@ As part of my Shuttleworth Fellowship I'm preparing quarterly reports on what I'
 [energy-blog]: http://blog.okfn.org/2011/02/04/europes-energy-a-new-mini-app-to-put-the-european-energy-targets-into-context/
 
 [ckan]: http://ckan.org/
-[ckan.net]: http://ckan.net/
-[ckan-wiki]: http://wiki.ckan.net/
+[ckan.net]: http://ckan.org/
+[ckan-wiki]: http://wiki.ckan.org/
 [ckan-v1.3]: http://ckan.org/2011/02/18/ckan-v1-3-released/
-[ckan-instances]: http://wiki.ckan.net/instances
+[ckan-instances]: http://wiki.ckan.org/instances
 
 [german-chapter]: http://okfn.de/2011/02/27/okfn-de-als-gemeinnuetzige-organisation-gegruendet/
 

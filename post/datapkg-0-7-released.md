@@ -26,7 +26,7 @@ There's a quick getting started section below (also see [the docs][doc]).
 
 ### About the release
 
-This release brings major new functionality to datapkg especially in regard to its integration with [CKAN](http://ckan.net/). datapkg now supports uploading as well as downloading and can now be easily extended via [plugins][plugins]. See the full changelog below for more details.
+This release brings major new functionality to datapkg especially in regard to its integration with [CKAN](http://ckan.org/). datapkg now supports uploading as well as downloading and can now be easily extended via [plugins][plugins]. See the full changelog below for more details.
 
 [plugins]: http://packages.python.org/datapkg/extending.html
 

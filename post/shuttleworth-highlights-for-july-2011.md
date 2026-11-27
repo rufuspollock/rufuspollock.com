@@ -55,8 +55,8 @@ As part of my Shuttleworth Fellowship I'm preparing monthly updates on what I've
 [Data Hub]: http://thedatahub.org/
 [ckan-vision]: http://ckan.org/2011/07/08/ckan-vision-update/
 [ckanjs]: http://github.com/okfn/ckanjs
-[DataDeck]: http://wiki.ckan.net/DataDeck
-[Data Packages]: http://wiki.ckan.net/Data_Package
+[DataDeck]: http://wiki.ckan.org/DataDeck
+[Data Packages]: http://wiki.ckan.org/Data_Package
 
 [Open Data Manual]: http://opendatamanual.org/
 

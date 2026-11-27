@@ -60,7 +60,7 @@ From the website:
 
 > ## Where can I find the data?
 
-> You can find links to the Eurostat data and various mirrors/versions in various different formats by [searching for 'eurostat' on CKAN](http://ckan.net/package/search?q=eurostat).
+> You can find links to the Eurostat data and various mirrors/versions in various different formats by [searching for 'eurostat' on CKAN](http://ckan.org/package/search?q=eurostat).
 
 > ## Where can I add notes or ideas?
 

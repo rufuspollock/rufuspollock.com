@@ -13,7 +13,7 @@ wordpress:
   - post_id: 215
 ---
 
-Last week someone pointed me a paper of Angus Deaton's (released in July) entitled [*Income, aging, health and wellbeing around the world: Evidence from the Gallup World Poll*](http://www.princeton.edu/~rpds/downloads/Deaton_Aging_and_wellbeing_around_the_world_All_July_07.pdf). As the title indicates, it uses a cross-country dataset from Gallup to look at well-being and its relation to income, age and health (I note that sadly the Gallup data looks to be proprietary -- unlike the data from the [World Values Survey](http://ckan.net/package/wvs/) which has been the prime data source for previous research on cross-country happiness research).
+Last week someone pointed me a paper of Angus Deaton's (released in July) entitled [*Income, aging, health and wellbeing around the world: Evidence from the Gallup World Poll*](http://www.princeton.edu/~rpds/downloads/Deaton_Aging_and_wellbeing_around_the_world_All_July_07.pdf). As the title indicates, it uses a cross-country dataset from Gallup to look at well-being and its relation to income, age and health (I note that sadly the Gallup data looks to be proprietary -- unlike the data from the [World Values Survey](http://ckan.org/package/wvs/) which has been the prime data source for previous research on cross-country happiness research).
 
 Deaton's paper has been getting a lot of attention and the main reason for this, apart from his stature as an economist and the excellent proprietary dataset, is that, in contrast to much previous work, he finds a robust relationship between self-reported life-satisfaction and national income (of a log-linear form):
 

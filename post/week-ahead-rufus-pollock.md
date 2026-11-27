@@ -37,7 +37,7 @@ wordpress:
 * Sysadmin and CKAN
 
 [contact]: http://okfn.org/members/rgrp
-[DataDeck]: http://wiki.ckan.net/DataDeck
+[DataDeck]: http://wiki.ckan.org/DataDeck
 [ckanjs]: http://github.com/okfn/ckanjs
 [Hypernotes]: http://github.com/okfn/hypernotes
 [Hypernotes Demo]: http://hypernotes.dev.okfn.org/static/app/index.html

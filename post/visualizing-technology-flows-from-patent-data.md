@@ -13,7 +13,7 @@ wordpress:
   - post_id: 366
 ---
 
-One of the things I've been playing around with over the last few months is the [NBER Patent dataset](http://www.ckan.net/package/read/patent-nber). This provides a listing of all US patents from 1963-1999 together with a full set of citations for patents in the period 1975-1999.
+One of the things I've been playing around with over the last few months is the [NBER Patent dataset](http://www.ckan.org/package/read/patent-nber). This provides a listing of all US patents from 1963-1999 together with a full set of citations for patents in the period 1975-1999.
 
 As it is an [open dataset](http://www.opendefinition.org/) you're able to get it and use it without seeking special permission, filling in forms or paying any money (so an especially big thank-you though to [Hall, Jaffe and Trajtenberg who created it](http://papers.nber.org/papers/w8498.pdf)).
 

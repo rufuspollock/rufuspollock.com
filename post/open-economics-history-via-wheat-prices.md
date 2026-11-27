@@ -13,7 +13,7 @@ wordpress:
   - post_id: 298
 ---
 
-One of the active [Open Knowledge Foundation](http://www.okfn.org/) projects is [Open Economics][oecon]. A substantial part of that effort ends up being data acquisition and 'cleaning': getting hold of economic data, parsing it into (computer) usable form and adding it to the [Store](http://www.openeconomics.net/store/). (Wouldn't it be nice if that data was already nicely [packaged up](http://www.ckan.net) or at least [in a decent raw form][raw] ...).
+One of the active [Open Knowledge Foundation](http://www.okfn.org/) projects is [Open Economics][oecon]. A substantial part of that effort ends up being data acquisition and 'cleaning': getting hold of economic data, parsing it into (computer) usable form and adding it to the [Store](http://www.openeconomics.net/store/). (Wouldn't it be nice if that data was already nicely [packaged up](http://www.ckan.org) or at least [in a decent raw form][raw] ...).
 
 Once this job is done, the data is there in a nice clean state for others to use -- plus we can draw some nice graphs (as we will see below). As an illustration of this process, we'll look at one particular dataset acquired earlier this year when, motivated by the large increases in commodity prices and the concerns expressed regarding their impact, I decided to see what data I could dig up on food prices (starting with Wheat).
 
