@@ -10,7 +10,9 @@ tags: [post]
 
 In this episode, we delve into the concept of neo-fascism, its historical roots, and its relevance to the U.S. election and global populist movements. By exploring the intersections of economic populism, cultural conservatism, and nationalism, we trace the parallels between past and present crises of modernity and their influence on political ideologies. [Originally published 19 Dec 2024 in [A Little Wiser](https://rufuspollock.substack.com/p/trump-neo-fascism-and-the-crisis)]
 
-🎧 **[Listen to the episode](https://rufuspollock.substack.com/p/trump-neo-fascism-and-the-crisis)** (19 min, audio on Substack).
+🎧 **Listen** (19 min):
+
+<audio controls preload="none" src="/media/trump-neo-fascism-crisis-of-modernity.mp3" style="width:100%"></audio>
 
 ![](images/trump-neo-fascism-and-the-crisis-of-modernity/539c9d7e-7dbf-4b12-84d1-9f94f55acfd3_772x531.jpeg)
 *Casa del Fascio covered in Fascist flags.*
