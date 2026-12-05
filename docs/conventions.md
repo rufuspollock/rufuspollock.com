@@ -131,6 +131,7 @@ the line together when a piece moves up the ladder.
 - Markdown with YAML frontmatter.
 - Wiki-style links: `[[Anna Karenina]]`.
 - YouTube embeds: `![[https://www.youtube.com/watch?v=VIDEO_ID]]`.
+- Audio: put a speech copy (64 kbps mono MP3, `ffmpeg -i in.mp3 -ac 1 -b:a 64k out.mp3`) in `media/` and play it with `<audio controls preload="none" src="/media/<slug>.mp3" style="width:100%"></audio>`. Flowershow serves it from its R2 storage. The master lives in the Life Itself shared Drive under its content piece, not here.
 - Do not use legacy embed formats: `{{< youtube … >}}`, `[embed]…[/embed]`, raw
   `<iframe>` or `<object>`.
 
