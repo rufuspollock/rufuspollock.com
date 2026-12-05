@@ -12,9 +12,11 @@ tags: [post, essay]
 
 ![The St Bartholomew's Day Massacre, Paris, August 1572](images/wars-of-religion-culture-war/st-bartholomews-day-massacre-dubois.webp)
 
-*The St Bartholomew's Day Massacre, Paris, 24 August 1572. Painting: François Dubois (c. 1572–84), Musée cantonal des Beaux-Arts, Lausanne. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La_masacre_de_San_Bartolom%C3%A9,_por_Fran%C3%A7ois_Dubois.jpg).*
+*The St Bartholomew's Day Massacre, Paris, 24 August 1572. Painting: François Dubois (c. 1572–84), Musée cantonal des Beaux-Arts, Lausanne.*
 
-It is the small hours of Sunday, 24 August 1572, and Paris is hot and crowded. The city is full of Protestant nobles, come for the wedding that was supposed to end ten years of civil war: their leader, Henri of Navarre, married the king's Catholic sister six days ago. Just before dawn the bell of Saint-Germain-l'Auxerrois begins to ring. Armed men force their way into the lodgings of Admiral Coligny, the greatest Protestant commander in France. They stab him and throw his body from the window into the courtyard, where the young Duke of Guise is waiting to see it done. Then the killing spreads beyond the soldiers. By morning, ordinary Parisians are hunting their neighbours through the streets, and the Seine is carrying bodies.
+It is the small hours of Sunday, 24 August 1572, and Paris is hot and crowded. The city is full of Protestant nobles, come for the wedding that was supposed to end ten years of civil war: their leader, Henri of Navarre, married the king's Catholic sister six days ago. Just before dawn the bell of Saint-Germain-l'Auxerrois begins to ring.
+
+Armed men force their way into the lodgings of Admiral Coligny, the greatest Protestant commander in France. They stab him and throw his body from the window into the courtyard, where the young Duke of Guise is waiting to see it done. Then the killing spreads beyond the soldiers. By morning, ordinary Parisians are hunting their neighbours through the streets, and the Seine is carrying bodies.
 
 Around 3,000 people died in Paris, and perhaps 10,000 or more across France as the massacres spread to other cities. The Pope had a *Te Deum* sung in celebration.
 
@@ -56,7 +58,7 @@ In France itself, the Protestants *lost*. By 1685 they were outlawed, converted 
 
 ## So where are we?
 
-If the analogy holds — and like all analogies it is imperfect — then we are in a deep paradigm conflict, not a normal political cycle. Social media amplifies it, as the printing press amplified the Reformation, but the root is the clash of paradigms: what I call the [[metacrisis]]. The rise of the new will keep provoking reaction, resourceful and modern in its methods. Both sides will keep polarising internally. And there will be many oscillations.
+If the analogy holds — and like all analogies it is imperfect — then we are in a deep paradigm conflict, not a normal political cycle. Social media amplifies it, as the printing press amplified the Reformation, but the root is the clash of paradigms: the [[metacrisis]]. The rise of the new will keep provoking reaction, resourceful and modern in its methods. Both sides will keep polarising internally. And there will be many oscillations.
 
 That is why I am wary of the relief many people feel after this month's Democratic victory: *we're back, it's all okay*. It isn't. A win, even a big one, is not a resolution — and generous victories may provoke the fiercest backlash. This is an interlude, not the end.
 

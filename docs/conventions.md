@@ -141,11 +141,12 @@ the line together when a piece moves up the ladder.
   320px slot): `cwebp -q 80 -resize 640 0 in.jpg -o out.webp`.
 - Portraits are tall: use `<img src="images/…" alt="…" width="320" />`, not
   `![]()`, so they don't fill the screen.
-- Credit third-party images in an italic caption directly below:
-  `*<What it shows>. Photo: <author>, [<licence>](<licence URL>), via [Wikimedia Commons](<file page>).*`
+- Caption in one italic line directly below, saying what the image shows: subject, artist or photographer, date, and where it hangs if that matters. No licence and no Commons link in the caption (Rufus, 2026-12-06):
+  `*The St Bartholomew's Day Massacre, Paris, 24 August 1572. Painting: François Dubois (c. 1572–84), Musée cantonal des Beaux-Arts, Lausanne.*`
+- Public domain and CC0 images need no credit line. If a licence requires attribution (CC BY, CC BY-SA, OGL), put one italic credits line at the end of the page, not in the caption.
 - Finding a portrait of a person: take the Wikipedia infobox image, then read
   its Commons file page for licence and author. Prefer free licences; fair use
-  is acceptable for a commentary note, but still credit the source.
+  is acceptable for a commentary note.
 
 ## Person notes
 
