@@ -174,3 +174,22 @@ see the `research-note` skill in
 - `docs/plans/` — dated design and migration docs.
 - `research-note` skill (life-itself/skills) — workflow for notes about a
   person or field, quick stub to researched note.
+
+## Site style and essay mode
+
+The look is the Reading System (Magazine) in `custom.css`; brief and decisions in `docs/site-design/brief.md`. Every page gets it with no frontmatter.
+
+Long essays and papers (many footnotes, real sections) can switch on **essay mode**: footnotes become margin notes (tap to open on phones), drop caps after section headings, a reading progress line. Add to the frontmatter:
+
+```yaml
+scripts: /js/reading.js
+```
+
+For a red "Chapter N" label above each `##`, only when the `##`s really are chapters:
+
+```yaml
+scripts:
+  - /js/reading-chapters.js
+  - /js/reading.js
+```
+
