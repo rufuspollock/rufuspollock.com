@@ -1,6 +1,6 @@
 # Home page: message brief
 
-Status: draft for Rufus, 2026-12-11. Part of the site design (`brief.md`, epic `rp-8td`). Process: `designing-look-and-feel` (message brief, small mood board, two or three layouts, build).
+Status: agreed by Rufus 2026-12-11 (decisions at the end). Part of the site design (`brief.md`, epic `rp-8td`). Process: `designing-look-and-feel` (message brief, small mood board, two or three layouts, build).
 
 Rufus (2026-12-11): "make a great landing page. probably want to move my short bio from bottom to near the top and design a nice layout etc etc ... first it needs to figure out what you want to convey to readers. do we want any animations or anything cool or anything like that ..."
 
@@ -75,3 +75,11 @@ Rufus asked directly, so a starting position, to be tested on the mood board: **
 ## Critique applied (2026-12-11)
 
 A fresh subagent critiqued the first draft. Taken: the why moved down to one line in the hero and full prose lower; named projects as the unit of the portal, areas as labels; proof line and the book added; garden above now; now shown only if current; one committed motion candidate; a message test in the done-check; the Flowershow-prospects row dropped. Left for Rufus: which bio.
+
+## Decisions (Rufus, 2026-12-11)
+
+- **Brief OK** ("Looks good"). The why moves down: "I get the why is fine to move down. I agree on that."
+- **Bio: the home page one**, not the About one. "The one I actually wrote at the bottom of the current landing page, which begins as a researcher, writer, entrepreneur exploring the intersection of culture, consciousness, and systems change, is I think a better short bio, and actually should go into the about page more." The About bio "is a bit out of date". (Follow-up, not this task: bring the home bio into the About page.)
+- **Tone: plainer is allowed.** "I sometimes think I use rather fancy language… you could write more in my tone [of the older essays] and I think that tone mixed with like Thich Nhat Hanh in a way… friendly, but warm, accessible, but yet authoritative, clear, rigorous." So the rule "restructure, don't rewrite" is relaxed: home page text may be edited towards that voice. Every changed sentence is shown to Rufus beside the original before it ships.
+- **Now: left off** the home page ("You can leave now off").
+- **Garden and recent posts should be presented better.** Whether the blog listing works in Flowershow and how to list recent posts is "a different question… maybe we need to resurrect the blog folder". The home page gets the best garden / recent-writing section it can with what works today; the blog listing itself is a follow-up.
