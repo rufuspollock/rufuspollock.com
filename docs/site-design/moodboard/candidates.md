@@ -20,3 +20,5 @@ Captured 2026-12-11 with headless Chrome at 1440×900 (raw captures in `raw/`, b
 | stephango.com | held | Very plain latest / topics / writing list; relevant for the writing list, not beautiful enough for the board. |
 | jzhao.xyz | held | The nicest Quartz garden; hold for a graph / garden board. |
 | plumvillage.org Thich Nhat Hanh calligraphy | dropped | Cookie overlay, and the calligraphies are in copyright. Worth finding a licensed image if the reaction points to brushwork. |
+
+Published board: https://claude.ai/artifact/DZM9yvjnJt7B7BPwYhsKVc (slug 65b1e2ab-828c-465d-b64f-cb1effaa9e33; republish the same page).
