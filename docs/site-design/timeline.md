@@ -156,4 +156,4 @@ Guessed for the sketches only, not facts: Flowershow from 2022, maths from 2000,
 
 ## Review page
 
-Private artifact with the references and the three sketches: link in the Beads task notes (`rp-8td.6`).
+Private artifact with the references and the three sketches: https://claude.ai/artifact/BnGDLQAZiKajsfRAUsCTZX
