@@ -1,18 +1,18 @@
 ---
 created: 2024-12-10
 date: 2024-12-10
-title: "The avalanche theory of politics"
+title: "An avalanche theory of politics"
 subtitle: "Pressure builds quietly for years, or even decades, and then everything moves at once. Don't mistake a quiet mountain for a safe one."
 permalink: /avalanche-theory-of-politics
 image: /images/avalanche-theory-of-politics/ice-avalanche-cerro-tronador-preview.webp
 tags: [essay, draft]
 ---
 
-# The avalanche theory of politics
+# An avalanche theory of politics
 
 In January 1989 Erich Honecker, the leader of East Germany, said the Berlin Wall would still be standing in fifty or even a hundred years. It came down that November.
 
-Big political change usually arrives like this. Nothing seems to move for years, or even decades, and then everything moves at once. Underneath, support and pressure have been building steadily the whole time, but none of it shows until it crosses a threshold. I call this the **avalanche theory of politics**. It matters because the long quiet stretch is exactly when people decide a cause is hopeless and give up, often just before it wins. That was true of civil rights in the 1950s. I think it is true of the politics of AI today.
+Big political change usually arrives like this. Nothing seems to move for years, or even decades, and then everything moves at once. Underneath, support and pressure have been building steadily the whole time, but none of it shows until it crosses a threshold. I call this an **avalanche theory of politics**. It matters because the long quiet stretch is exactly when people decide a cause is hopeless and give up, often just before it wins. That was true of civil rights in the 1950s. I think it is true of the politics of AI today.
 
 ![A thick shelf of ice along the top of a dark cliff, with ice pouring off its edge and bursting into a great white cloud on the rocks below](images/avalanche-theory-of-politics/ice-avalanche-cerro-tronador.webp)
 
@@ -96,7 +96,7 @@ Nothing has passed in Congress yet, and it may not soon. So this one is not over
 - **Keep adding snow.** Every changed mind counts, even when it changes no outcome today.
 - **Be ready for the window.** You cannot choose the moment. You can have the proposal, the coalition and the draft bill ready when it comes.
 - **Expect speed.** When it goes, it goes faster than anyone is prepared for, and the law itself will speed it up.
-- **Not every slope slides.** Some snow just melts. The Equal Rights Amendment passed Congress in 1972 and looked certain; it stalled three states short and never recovered. So check that the snow really is building: is private opinion moving, are more people organising, are new kinds of people turning up? If not, quiet may just be quiet. And it is hard to say in advance where the threshold is: the famous claim that a committed 25% is enough rests on thinner evidence than its fans suggest (see [[Experimental Evidence for Tipping Points in Social Convention]]). The avalanche theory is not a promise that your cause will win. It is a warning against concluding, from a quiet mountain, that it never can.
+- **Not every slope slides.** Some snow just melts. The Equal Rights Amendment passed Congress in 1972 and looked certain; it stalled three states short and never recovered. So check that the snow really is building: is private opinion moving, are more people organising, are new kinds of people turning up? If not, quiet may just be quiet. And it is hard to say in advance where the threshold is: the famous claim that a committed 25% is enough rests on thinner evidence than its fans suggest (see [[Experimental Evidence for Tipping Points in Social Convention]]). This is not a promise that your cause will win. It is a warning against concluding, from a quiet mountain, that it never can.
 
 ## Further reading
 

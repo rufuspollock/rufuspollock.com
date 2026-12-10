@@ -1,4 +1,4 @@
-"""Figure for "The avalanche theory of politics", in the Seeds of Renaissance diagram style
+"""Figure for "An avalanche theory of politics", in the Seeds of Renaissance diagram style
 (~/src/life-itself/design/sor-design-system/diagrams.md). Illustrative curves, not data.
 
 Run from the repo root (needs fonttools, uharfbuzz, and Chrome for the PNGs):
