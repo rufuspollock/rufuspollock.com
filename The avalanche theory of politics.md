@@ -10,19 +10,17 @@ tags: [essay, draft]
 
 # The avalanche theory of politics
 
-🌿 **Draft** — first full pass. The argument is complete; the AI section was added in December 2026.
+In January 1989 Erich Honecker, the leader of East Germany, said the Berlin Wall would still be standing in fifty or even a hundred years. It came down that November.
 
-Snow falls on a mountain. Day after day it settles, layer on layer, and nothing happens. You could watch that slope for a whole winter and conclude that nothing ever will.
-
-Then one morning the whole slope goes.
+Big political change usually arrives like this. Nothing seems to move for years, or even decades, and then everything moves at once. Underneath, support and pressure have been building steadily the whole time, but none of it shows until it crosses a threshold. I call this the **avalanche theory of politics**. It matters because the long quiet stretch is exactly when people decide a cause is hopeless and give up, often just before it wins. That was true of civil rights in the 1950s. I think it is true of the politics of AI today.
 
 ![A thick shelf of ice along the top of a dark cliff, with ice pouring off its edge and bursting into a great white cloud on the rocks below](images/avalanche-theory-of-politics/ice-avalanche-cerro-tronador.webp)
 
 *An ice avalanche falling from the glacier on Cerro Tronador, Argentina. The mountain's name means "Thunderer", after the sound.*
 
-Politics is like this far more often than we admit. If you have worked for a cause you know the feeling: *we've pushed at this door for years, or even decades, and nothing is changing. It's hopeless.* That is the person looking at the mountain and saying: there's more snow, sure, but there's no avalanche. There is never going to be an avalanche.
+Think of snow on a mountain. Day after day it settles, layer on layer, and nothing happens. You could watch that slope for a whole winter and conclude that nothing ever will. Then one morning the whole slope goes.
 
-I call this the **avalanche theory of politics**. It is a basic point, but one I come back to again and again, so I want it written down in one place.
+If you have worked for a cause you know the feeling: *we've pushed at this door for years, or even decades, and nothing is changing. It's hopeless.* That is the person looking at the mountain and saying: there's more snow, sure, but there's no avalanche. There is never going to be an avalanche.
 
 And I mean it as good news. We usually think of an avalanche as a disaster. Here it is the thing you have been working for: the moment the Wall comes down, the moment the law finally passes. The point is that it can come, and come fast, even when everything looks frozen.
 
@@ -50,7 +48,7 @@ In the quiet period we consistently underestimate the chance of change, because 
 
 You are not tracking the memetics of your whole society. Nobody is. And much of the shift is deliberately hidden. Timur Kuran calls this **preference falsification**: people hide what they really think when saying it looks costly. His paper on the revolutions of 1989, ["Now Out of Never"](https://doi.org/10.2307/2010422), asks why almost nobody saw them coming, including the people who made them. His answer is that private opinion had moved a long way while public opinion had not moved at all.
 
-In January 1989 Erich Honecker said the Berlin Wall would still be standing in fifty or even a hundred years if the reasons for it remained. It came down that November.
+So when Honecker made his prediction that January (the Wall would last, he said, as long as the reasons for it remained), almost nobody on either side of it would have bet against him.
 
 ![A crowd standing along the top of the Berlin Wall in front of the Brandenburg Gate, with more people gathered below](images/avalanche-theory-of-politics/berlin-wall-brandenburg-gate-1989.webp)
 
