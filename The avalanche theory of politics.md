@@ -4,7 +4,7 @@ date: 2024-12-10
 title: "The avalanche theory of politics"
 subtitle: "Pressure builds quietly for years, or even decades, and then everything moves at once. Don't mistake a quiet mountain for a safe one."
 permalink: /avalanche-theory-of-politics
-image: /images/avalanche-theory-of-politics/pressure-and-visible-change.svg
+image: /images/avalanche-theory-of-politics/loutherbourg-avalanche-in-the-alps.webp
 tags: [essay, draft]
 ---
 
@@ -15,6 +15,10 @@ tags: [essay, draft]
 Snow falls on a mountain. Day after day it settles, layer on layer, and nothing happens. You could watch that slope for a whole winter and conclude that nothing ever will.
 
 Then one morning the whole slope goes.
+
+![Painting of travellers on an Alpine path recoiling as an avalanche of snow and ice crashes down the gorge beside them](images/avalanche-theory-of-politics/loutherbourg-avalanche-in-the-alps.webp)
+
+*An Avalanche in the Alps: travellers caught as the slope comes down. Painting: Philip James de Loutherbourg (1803), Tate Britain.*
 
 Politics is like this far more often than we admit. If you have worked for a cause you know the feeling: *we've pushed at this door for years, or even decades, and nothing is changing. It's hopeless.* That is the person looking at the mountain and saying: there's more snow, sure, but there's no avalanche. There is never going to be an avalanche.
 
