@@ -7,8 +7,6 @@ tags: [essay, draft]
 
 # The Information Design of Footnotes
 
-🌿 **Draft** — first pass, from a long-standing note. Rough but the argument is complete.
-
 Why are books still so badly designed for the apparatus that supports their argument — the footnotes, the endnotes, the bibliography?
 
 Consider the standard arrangement. Footnotes sit at the bottom of the page, forcing the eye down and back up, when they could sit in the margin alongside the text they annotate. Endnotes are worse: banished to the back of the book, so following one means a two-handed excavation and a lost place. The bibliography is further back still, and the citations that point to it are terse to the point of uselessness — a name and a year, rarely a title, so you cannot tell whether the thing being cited is a book you know, a paper you should read, or a passing aside.

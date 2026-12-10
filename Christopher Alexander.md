@@ -5,8 +5,6 @@ tags: [stub]
 
 # Christopher Alexander
 
-🌱 **Seed** — a place to keep Alexander's own words on the objectivity of value. Biography and the wider work still to add.
-
 Christopher Alexander (1936–2022) was an architect and design theorist, author of *A Pattern Language* (1977), *The Timeless Way of Building* (1979) and the four-volume *The Nature of Order* (2002–05). For me he is the clearest and most concrete case of what I'd call **value realism**: the claim that value is real, not a projection of individual taste. His version is about buildings and towns. Good and bad in the built environment is, he says, "an objective matter", the difference between life and its absence, and it turns on a *timeless quality* that can't be pinned to a single name.
 
 I come back to these passages often, so here they are, with the pages as I read them. Both are, in effect, Alexander stating the philosophy plainly: first *that* the quality is real and objective (*The Timeless Way of Building*), then *why* we've been taught not to see it (*The Nature of Order*, Book 4, *The Luminous Ground*).

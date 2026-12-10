@@ -5,8 +5,6 @@ tags: [stub, teaching, learning]
 
 # Plant a question before you explain
 
-🌱 **Seed** — distilled from one article and my own take; not yet tested in my talks.
-
 Clarity isn't enough. The brain protects the mental models it already has, and only takes in new information when it *wants* the answer. So the moment before the explanation deserves as much design attention as the explanation itself: **plant a question in the learner's mind, ideally one they start answering with a prediction, before you give them the information.**
 
 Compare:

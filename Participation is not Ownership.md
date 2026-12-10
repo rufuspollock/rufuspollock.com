@@ -7,8 +7,6 @@ tags: [essay, draft]
 
 # Participation is not Ownership
 
-🌿 **Draft** — a short note from 2020-10-31, lightly tidied. The core claim is here; the examples and caveats are not yet filled in.
-
 In more "progressive" organisations and circles we often equate participation with ownership. That is a mistake.
 
 Do-ocracy — decisions belong to whoever shows up and does the work — sounds egalitarian, but it reliably drifts toward the tyranny of the incompetent: influence accrues to those with the most free time and the most appetite for meetings, not to those with the best judgement or the most at stake.
