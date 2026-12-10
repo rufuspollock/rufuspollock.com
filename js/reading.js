@@ -1,7 +1,7 @@
 /* Essay mode for rufuspollock.com: the Reading System (ux-patterns/reading-system) on Flowershow.
    Add to a page's frontmatter:   scripts: /js/reading.js
-   Options go in the query:       scripts: /js/reading.js?chapters   (red "Chapter N" label above each h2)
-                                  ?nodropcap  (no drop caps after chapter headings)   ?noprogress  (no progress line)
+   Options: list an option script before it (Flowershow drops query strings from script paths):
+     /js/reading-chapters.js   red "Chapter N" label above each h2
    It adds the class rs-essay to <html> (styles are in custom.css) and turns footnotes into sidenotes:
    in the margin on wide screens, tap to open on phones. Without it the page still reads well.
    A Flowershow page script: safe to run many times, and it undoes itself on flowershow:page-leave. */
@@ -10,7 +10,9 @@
   if (!me?.isConnected) return;
   const mdx = document.querySelector(".rendered-mdx:not(.is-plain)");
   if (!mdx || mdx.hasAttribute("data-rs-essay")) return;
-  const opts = new URL(me.src, location.href).searchParams;
+  const given = window.__rsOptions || {};
+  delete window.__rsOptions;   // options apply to this page only
+  const opts = { has: (k) => !!given[k] };
   const html = document.documentElement;
   const added = [];      // nodes this script inserted
   const marked = [];     // [element, className] pairs this script set
