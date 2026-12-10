@@ -8,7 +8,7 @@ import math, os, pathlib, sys
 
 SOR = pathlib.Path(os.environ.get("SOR_SYSTEM", pathlib.Path.home() / "src/life-itself/design/sor-design-system/system"))
 sys.path.insert(0, str(SOR / "build"))
-from outline import apfel, apfel_m, write_figure, INK, RED, DISC  # noqa: E402
+from outline import apfel, apfel_m, signature, write_figure, INK, RED, DISC  # noqa: E402
 
 M, SIG_FOOT = 72, 56
 TINT, GREY, RULE = "#fbdbdb", "#8a847a", "#e0dacf"
@@ -70,10 +70,11 @@ out.append(text("Building, unseen", LABEL, px(ul) - 20, py((support(ul) + FLAT) 
 # under the axis: the two stretches of time
 out += [tag("Years, or even decades: “nothing is happening”", (X0 + xc) / 2, BASE + 44, anchor="middle"),
         tag("Then months", xc + 14, BASE + 44)]
-# title, subtitle, signature (the site's address; no Seeds of Renaissance mark on a personal post)
+# title, subtitle, signature
+sig, sigw = signature("light", url="seedsofrenaissance.org")
 out += [text("Nothing Happens, Then Everything Does", TITLE, M, M + 42),
         text("Support builds steadily. What you can see moves only when it crosses a threshold · illustrative", SUBTITLE, M, M + 84, opacity=0.6),
-        text("RUFUSPOLLOCK.COM", 20, W - M, H - SIG_FOOT - DISC / 2 + 7, apfel_m, opacity=0.6, anchor="end", track=2)]
+        f'<g transform="translate({W - M - sigw:.1f} {H - SIG_FOOT - DISC})">{sig}</g>']
 
 if __name__ == "__main__":
     name = sys.argv[1] if len(sys.argv) > 1 else "figure"

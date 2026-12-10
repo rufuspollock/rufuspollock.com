@@ -4,7 +4,7 @@ date: 2024-12-10
 title: "The avalanche theory of politics"
 subtitle: "Pressure builds quietly for years, or even decades, and then everything moves at once. Don't mistake a quiet mountain for a safe one."
 permalink: /avalanche-theory-of-politics
-image: /images/avalanche-theory-of-politics/powder-avalanche-zinal.webp
+image: /images/avalanche-theory-of-politics/ice-avalanche-cerro-tronador-preview.webp
 tags: [essay, draft]
 ---
 
@@ -16,9 +16,9 @@ Snow falls on a mountain. Day after day it settles, layer on layer, and nothing 
 
 Then one morning the whole slope goes.
 
-![A huge white cloud of powder snow pouring down a sunlit Alpine slope under a clear blue sky](images/avalanche-theory-of-politics/powder-avalanche-zinal.webp)
+![A thick shelf of ice along the top of a dark cliff, with ice pouring off its edge and bursting into a great white cloud on the rocks below](images/avalanche-theory-of-politics/ice-avalanche-cerro-tronador.webp)
 
-*A powder avalanche above Zinal, in the Swiss Alps.*
+*An ice avalanche falling from the glacier on Cerro Tronador, Argentina. The mountain's name means "Thunderer", after the sound.*
 
 Politics is like this far more often than we admit. If you have worked for a cause you know the feeling: *we've pushed at this door for years, or even decades, and nothing is changing. It's hopeless.* That is the person looking at the mountain and saying: there's more snow, sure, but there's no avalanche. There is never going to be an avalanche.
 
@@ -111,4 +111,4 @@ Nothing has passed in Congress yet, and it may not soon. So this one is not over
 - Cass Sunstein, *How Change Happens* (2019).
 - Margaret Tankard and Elizabeth Levy Paluck, ["The Effect of a Supreme Court Decision Regarding Gay Marriage on Social Norms and Personal Attitudes"](https://doi.org/10.1177/0956797617709594), *Psychological Science* (2017).
 
-*Photos via Wikimedia Commons: dahu1 (CC BY-SA 3.0); unknown photographer, reproduction by Lear 21 (CC BY-SA 3.0).*
+*Photos: avalanche by Lucas Leonel Suárez (Unsplash); Berlin Wall via Wikimedia Commons, unknown photographer, reproduction by Lear 21 (CC BY-SA 3.0).*
