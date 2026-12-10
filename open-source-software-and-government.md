@@ -6,6 +6,7 @@ date: 2016-07-12T11:26:09
 provenance: [ wordpress, rufuspollock.org, migration-201703 ]
 wordpress:
   - page_id: 2069
+scripts: /js/reading.js?chapters
 ---
 
 <p style={{ textAlign: "center" }}>

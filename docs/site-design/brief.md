@@ -1,6 +1,6 @@
 # Site design brief: rufuspollock.com
 
-Status: draft 2, 2026-12-10 (after a subagent critique), awaiting Rufus's review. Process: the `designing-look-and-feel` skill (brief, research, mood board, mockups, select, build, cycle).
+Status: agreed by Rufus 2026-12-10 ("yes reading system look… move ahead"). Decisions are in the last section. Process: the `designing-look-and-feel` skill (brief, research, mood board, mockups, select, build, cycle).
 
 ## Goal
 
@@ -111,10 +111,11 @@ Essay mode, 9(d), depends on nothing above and can start once the brief is agree
 
 `docs/` is excluded from publishing (`contentExclude`), so none of this appears on the site. Tasks are in Beads under the epic named in `README.md`.
 
-## Questions for Rufus
+## Decisions (Rufus, 2026-12-10)
 
-1. **Is the Reading System the design you meant?** It is the only site design in `ux-patterns`, and it covers article pages only. If there is another (a home page or whole-site mockup, perhaps in an artifact or another repo), point to it.
-2. **The feel.** Is "Clear mind, open heart" right, or what would you change? A few words of your own would do more than any edit of mine.
-3. **Ship the type early?** Recommended: ship essay mode on the two pilot essays now (it is settled), and hold site-wide type until a direction is picked, so the essay look does not decide the whole site by default. The alternative, from the October plan, is to put Magazine type on every page straight away: a quicker visible gain, but every direction then becomes a variation on it.
-4. **Dark mode.** Recommended: design dark values, as in the October plan. The alternative is to turn the switch off (the Reading System is "paper pages", light only). Either way it is settled before any new CSS ships, since the live site has a mode switch.
-5. **Home page text.** Assumed: restructure, do not rewrite. Say if you want the words reworked too.
+- **Starting design: the Reading System look.** "yes reading ssystem look… i think reading system is pretty good… (maybe not quite enough distinctiveness but already a lot better)." So it goes on the whole site now, not essays only; the mood board and directions that follow are about adding distinctiveness on top of it, not replacing it.
+- **Feel:** the brief's feel is accepted ("i like your brief b4 you had of feel"). Working phrase "Clear mind, open heart"; the first draft's phrase was "A scholar's garden". Rufus did not say which wording; neither is reopened unless he does.
+- **The earlier options** he remembered are the In Tech We Trust mockups: three styles (Academic, Magazine, Personal) on one essay. v1 https://claude.ai/artifact/TdyivbY61BVeSmkKSieeEH, v2 https://claude.ai/artifact/HSKsnGU9JmQJn1MedRrNrA, written up with his verdicts in `~/src/rufuspollock/ux-patterns/essay-pages/mockups/in-tech-we-trust/README.md`. The research board behind them: https://claude.ai/artifact/PVtWUxMDeaWh8bi15bBeW9.
+- **Not the starting design:** the Research Flowershow theme (`~/src/life-itself/design/research-flowershow-theme/`, Inter, Claude-viewer look). Its `house.js` (footnote cards, contents rail) is working Flowershow code worth borrowing from.
+- **Dark mode** (agent default, not yet confirmed): dark values are designed, as the October plan recommended.
+- **Home page text** (agent default): restructure, do not rewrite.

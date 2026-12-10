@@ -6,6 +6,7 @@ date: 2014-05-23T10:14:52
 provenance: [ wordpress, rufuspollock.org, migration-201703 ]
 wordpress:
   - page_id: 1335
+scripts: /js/reading.js
 ---
 ## *Rufus Pollock &mdash; 1997* ##
 
