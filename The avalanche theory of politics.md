@@ -4,7 +4,7 @@ date: 2024-12-10
 title: "The avalanche theory of politics"
 subtitle: "Pressure builds quietly for years, or even decades, and then everything moves at once. Don't mistake a quiet mountain for a safe one."
 permalink: /avalanche-theory-of-politics
-image: /images/avalanche-theory-of-politics/loutherbourg-avalanche-in-the-alps.webp
+image: /images/avalanche-theory-of-politics/powder-avalanche-zinal.webp
 tags: [essay, draft]
 ---
 
@@ -16,17 +16,19 @@ Snow falls on a mountain. Day after day it settles, layer on layer, and nothing 
 
 Then one morning the whole slope goes.
 
-![Painting of travellers on an Alpine path recoiling as an avalanche of snow and ice crashes down the gorge beside them](images/avalanche-theory-of-politics/loutherbourg-avalanche-in-the-alps.webp)
+![A huge white cloud of powder snow pouring down a sunlit Alpine slope under a clear blue sky](images/avalanche-theory-of-politics/powder-avalanche-zinal.webp)
 
-*An Avalanche in the Alps: travellers caught as the slope comes down. Painting: Philip James de Loutherbourg (1803), Tate Britain.*
+*A powder avalanche above Zinal, in the Swiss Alps.*
 
 Politics is like this far more often than we admit. If you have worked for a cause you know the feeling: *we've pushed at this door for years, or even decades, and nothing is changing. It's hopeless.* That is the person looking at the mountain and saying: there's more snow, sure, but there's no avalanche. There is never going to be an avalanche.
 
 I call this the **avalanche theory of politics**. It is a basic point, but one I come back to again and again, so I want it written down in one place.
 
-![Chart: underlying pressure rises smoothly over time while visible political change stays flat, then jumps when pressure crosses a threshold](images/avalanche-theory-of-politics/pressure-and-visible-change.svg)
+And I mean it as good news. We usually think of an avalanche as a disaster. Here it is the thing you have been working for: the moment the Wall comes down, the moment the law finally passes. The point is that it can come, and come fast, even when everything looks frozen.
 
-*Support builds smoothly. What you can see does not move at all until support crosses a threshold, and then it moves all at once.*
+![Nothing happens, then everything does: support builds steadily for years while visible change (laws, votes, policy) stays flat, then jumps within months once support crosses a threshold](images/avalanche-theory-of-politics/nothing-happens-then-everything-does.svg)
+
+*Support builds smoothly. What you can see does not move until support crosses a threshold, and then it moves all at once. Illustrative, not data.*
 
 ## Why politics has avalanches
 
@@ -49,6 +51,10 @@ In the quiet period we consistently underestimate the chance of change, because 
 You are not tracking the memetics of your whole society. Nobody is. And much of the shift is deliberately hidden. Timur Kuran calls this **preference falsification**: people hide what they really think when saying it looks costly. His paper on the revolutions of 1989, ["Now Out of Never"](https://doi.org/10.2307/2010422), asks why almost nobody saw them coming, including the people who made them. His answer is that private opinion had moved a long way while public opinion had not moved at all.
 
 In January 1989 Erich Honecker said the Berlin Wall would still be standing in fifty or even a hundred years if the reasons for it remained. It came down that November.
+
+![A crowd standing along the top of the Berlin Wall in front of the Brandenburg Gate, with more people gathered below](images/avalanche-theory-of-politics/berlin-wall-brandenburg-gate-1989.webp)
+
+*Berliners on top of the Wall at the Brandenburg Gate, November 1989.*
 
 ## Mistake two: thinking you can time it
 
@@ -104,3 +110,5 @@ Nothing has passed in Congress yet, and it may not soon. So this one is not over
 - Per Bak, *How Nature Works* (1996).
 - Cass Sunstein, *How Change Happens* (2019).
 - Margaret Tankard and Elizabeth Levy Paluck, ["The Effect of a Supreme Court Decision Regarding Gay Marriage on Social Norms and Personal Attitudes"](https://doi.org/10.1177/0956797617709594), *Psychological Science* (2017).
+
+*Photos via Wikimedia Commons: dahu1 (CC BY-SA 3.0); unknown photographer, reproduction by Lear 21 (CC BY-SA 3.0).*
