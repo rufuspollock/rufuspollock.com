@@ -17,9 +17,8 @@ Published rationale: `info-architecture-for-this-site.md`.
   Add `tags` when known.
 - **Type tags:** `post` (on the feed), `stub` (WIP), `bookmark`, `book`, `film`,
   `article`, `essay`. They compose: `[book, stub]`.
-- **Essay growth stage:** tag is canonical, emoji line is the skin.
-  `stub`→🌱 **Seed**, `draft`→🌿 **Draft**, `post`→🌳 **Evergreen**. First body
-  line after the `# H1`: `<emoji> **<label>** — <short status>`.
+- **Essay growth stage:** tag only: `stub`, `draft`, `post`. No emoji status
+  line in the body. Open with a lede, then a nut graf.
 - **Links & embeds:** `[[Wiki links]]`; YouTube as
   `![[https://www.youtube.com/watch?v=ID]]`. No `{{< youtube >}}`, `[embed]`, raw
   `<iframe>`.

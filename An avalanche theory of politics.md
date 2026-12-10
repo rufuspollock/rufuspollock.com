@@ -5,7 +5,7 @@ title: "An avalanche theory of politics"
 subtitle: "Pressure builds quietly for years, or even decades, and then everything moves at once. Don't mistake a quiet mountain for a safe one."
 permalink: /avalanche-theory-of-politics
 image: /images/avalanche-theory-of-politics/ice-avalanche-cerro-tronador-preview.webp
-tags: [essay, draft]
+tags: [post, essay]
 ---
 
 # An avalanche theory of politics

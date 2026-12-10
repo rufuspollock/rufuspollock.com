@@ -104,27 +104,16 @@ half-written essay.
 
 ## Growth stage (essays)
 
-Essays carry a growth stage. The **tag is the canonical state**; the emoji line is
-the human-facing skin. Scoped to essays for now — books, films, and bookmarks have
+Essays carry a growth stage, recorded **only as a tag**. Scoped to essays for now — books, films, and bookmarks have
 their own lifecycle and don't use this ladder.
 
-| Tag     | Emoji | Body label   | Meaning                                        |
-|---------|-------|--------------|-----------------------------------------------|
-| `stub`  | 🌱    | **Seed**     | captured, not yet written up                   |
-| `draft` | 🌿    | **Draft**    | first pass; argument roughed in, gaps flagged  |
-| `post`  | 🌳    | **Evergreen**| finished and polished; on the blog feed        |
+| Tag     | Meaning                                        |
+|---------|-----------------------------------------------|
+| `stub`  | captured, not yet written up                   |
+| `draft` | first pass; argument roughed in, gaps flagged  |
+| `post`  | finished and polished; on the blog feed        |
 
-Convention: the first line of the body, immediately after the `# H1`, states the
-stage:
-
-```markdown
-# The Information Design of Footnotes
-
-🌿 **Draft** — first pass, from a long-standing note. Rough but the argument is complete.
-```
-
-Keep it to one line: `<emoji> **<label>** — <short status>`. Update the tag and
-the line together when a piece moves up the ladder.
+**No status line in the body** (Rufus, 2026-12-10). Do not open an essay with `🌿 **Draft** — …` or similar: it is not what a reader wants to read first. An essay opens with a clear lede (a concrete, striking fact or claim), then a nut graf (what the piece argues and why it matters). Older essays may still carry an emoji status line; remove it when you next edit them.
 
 ## Content conventions
 
@@ -181,7 +170,7 @@ see the `research-note` skill in
 - `info-architecture-for-this-site.md` — published rationale + key decisions.
 - `AGENTS.md` — short agent-facing version.
 - `kmojis.md` — published guide to knowledge-work / task emojis (distinct from
-  the growth-stage emojis above).
+  the old growth-stage emojis).
 - `docs/plans/` — dated design and migration docs.
 - `research-note` skill (life-itself/skills) — workflow for notes about a
   person or field, quick stub to researched note.
