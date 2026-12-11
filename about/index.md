@@ -3,6 +3,14 @@ title: About
 description: Rufus Pollock bio and headshots
 ---
 
+Rufus Pollock is a researcher, writer and entrepreneur exploring the intersection of **culture, consciousness, and systems change**.
+
+Formerly the **Founder of the Open Knowledge Foundation** and an **Open Data pioneer**, his current work with **[Life Itself](https://lifeitself.org/)** and the **[Seeds of Renaissance](https://seedsofrenaissance.org/)** focuses on inner-led social change to renew our civilisation’s foundations.
+
+He studied mathematics then economics at the **University of Cambridge**, obtaining a PhD and then a research fellowship. Following that he founded an international NGO and advised governments and international organisations on information policy and digital infrastructure. His present focus is cultivating wisdom practices and frameworks for systemic renewal.
+
+### Longer bio
+
 Rufus is an entrepreneur, activist and author as well as a long-term zen practitioner. He is passionate about finding wiser, weller ways to live together.
 
 He has founded a variety of initiatives including [Life Itself][], [Open Knowledge Foundation][], and [Datopian][] which have had global impact. His 2018 book [Open Revolution][] is about making a radically freer and fairer information age and has been translated into multiple languages. His next book "Wiser Societies" is about the cultural dark matter that enables societies be wiser (and weller). Previously he has been the Mead Fellow in Economics at the University of Cambridge as well as a Shuttleworth and Ashoka Fellow. A recognized global expert on the information society, he has worked with G7 governments, IGOs like the UN, Fortune 500 companies as well as many civil society organizations. He holds a PhD in Economics and a double first in Mathematics from the University of Cambridge.
