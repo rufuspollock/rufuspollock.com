@@ -6,6 +6,8 @@ title: Now
 
 *Last updated: February 2026*
 
+For what shipped week by week, and the long view, see the [timeline](/timeline).
+
 ## What I'm working on
 
 - [[projects/Life Itself|Life Itself]]

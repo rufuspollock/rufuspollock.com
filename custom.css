@@ -287,3 +287,60 @@ body { background: var(--rs-bg); color: var(--rs-ink); font-family: var(--rs-tex
 }
 @media (prefers-reduced-motion: reduce) { .home .hs-e, .home .hs-lin { transition: none; } }
 .home .home-streams-svg a, .home .home-streams-svg a:hover { text-decoration: none; }
+
+/* ==========================================================================
+   TIMELINE. The /timeline page only (timeline.md, layout: plain). Everything is scoped to .tl.
+   Brief: docs/site-design/timeline.md. Now, Recent weeks and the year are generated into
+   timeline.md by scripts/build-timeline.mjs from data/timeline.json and changelog/*.md.
+   The long view inside it is the projects catalog's chart (CATALOG section), not styled here.
+   ========================================================================== */
+.tl { max-width: 1240px; margin-inline: auto; padding: 0 48px var(--rs-s5); font-family: var(--rs-text); font-size: 18px; line-height: 1.5; color: var(--rs-ink); font-variant-numeric: oldstyle-nums proportional-nums; box-sizing: content-box; }
+.tl *, .tl *::before, .tl *::after { box-sizing: border-box; }
+.tl p { margin: 0; text-wrap: pretty; }
+.tl a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; text-decoration-color: color-mix(in srgb, var(--rs-accent) 55%, transparent); }
+.tl a:hover { color: var(--rs-accent); }
+.tl strong { font-weight: 650; }
+.tl-head { padding: 56px 0 40px; }
+.tl-head h1 { font-family: var(--rs-display); font-weight: 600; font-size: clamp(44px, 6vw, 72px); line-height: .96; letter-spacing: -.015em; margin: 0 0 14px; }
+.tl .tl-dek { font-style: italic; font-size: 21px; line-height: 1.35; color: var(--rs-ink2); max-width: 30em; }
+.tl .tl-jump { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 22px; font-family: var(--rs-ui); font-size: 14px; font-weight: 500; }
+.tl .tl-jump a { color: var(--rs-ink2); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--rs-accent) 55%, transparent); padding-bottom: 1px; }
+.tl section { border-top: 2px solid var(--rs-ink); padding: 18px 0 56px; display: grid; grid-template-columns: 200px minmax(0, 1fr); column-gap: 48px; scroll-margin-top: 80px; }
+.tl section > * { grid-column: 2; max-width: 46em; }
+.tl section > h2 { grid-column: 1; grid-row: 1 / span 9; font-family: var(--rs-display); font-weight: 600; font-size: 34px; line-height: 1.02; letter-spacing: -.01em; margin: 0; font-variant-numeric: lining-nums; }
+.tl .tl-note, .tl .tl-more { font-family: var(--rs-ui); font-size: 14px; line-height: 1.45; color: var(--rs-muted); margin: 6px 0 18px; }
+.tl .tl-more { margin: 18px 0 0; }
+.tl .tl-note a, .tl .tl-more a { color: var(--rs-ink2); }
+/* now: the things in focus, two columns of name and one line */
+.tl-now-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+.tl-now-list li { padding: 11px 0 12px; border-top: 1px solid var(--rs-rule); }
+.tl-now-list li a { display: block; font-family: var(--rs-display); font-weight: 600; font-size: 25px; line-height: 1.1; text-decoration: none; }
+.tl-now-list li span { display: block; font-size: 16.5px; line-height: 1.4; color: var(--rs-ink2); margin-top: 3px; }
+/* rows: a date in a quiet left column, the entries beside it */
+.tl-rows { list-style: none; margin: 0; padding: 0; }
+.tl-rows > li { display: grid; grid-template-columns: 8.2em minmax(0, 1fr); column-gap: 20px; padding: 11px 0 12px; border-top: 1px solid var(--rs-rule); }
+.tl-year .tl-rows > li { grid-template-columns: 3.4em minmax(0, 1fr); padding: 7px 0 8px; }
+.tl-year .tl-rows > li:has(.tl-when:empty) { border-top-color: transparent; padding-top: 0; }
+.tl .tl-when { font-family: var(--rs-ui); font-size: 13px; font-weight: 500; line-height: 1.5; letter-spacing: .02em; color: var(--rs-muted); font-variant-numeric: lining-nums tabular-nums; text-decoration: none; padding-top: 3px; }
+.tl .tl-when i { font-style: normal; display: block; font-weight: 400; opacity: .75; }
+.tl a.tl-when:hover { color: var(--rs-accent); }
+.tl-rows p { font-size: 17px; line-height: 1.42; }
+.tl-rows p + p { margin-top: 7px; }
+.tl-rows p strong a { text-decoration: none; }
+.tl-rows p strong::after { content: "\00a0·"; color: var(--rs-muted); font-weight: 400; }
+/* the long view: the catalog's chart gets the full width under the heading */
+.tl section.tl-long { display: block; }
+.tl section.tl-long > * { max-width: none; }
+.tl section.tl-long > h2 { margin-bottom: 4px; }
+@media (max-width: 860px) {
+  .tl { padding-inline: 20px; font-size: 17px; }
+  .tl-head { padding: 32px 0 28px; }
+  .tl .tl-dek { font-size: 19px; }
+  .tl section { display: block; padding-bottom: 40px; }
+  .tl section > h2 { font-size: 30px; margin-bottom: 4px; }
+  .tl-now-list { grid-template-columns: 1fr; }
+  .tl-rows > li { grid-template-columns: 1fr; }
+  .tl .tl-when i { display: inline; }
+  .tl-recent .tl-when { padding: 0 0 4px; }
+  .tl-year .tl-rows > li { grid-template-columns: 3em minmax(0, 1fr); }
+}

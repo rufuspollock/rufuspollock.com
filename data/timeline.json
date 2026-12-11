@@ -1,0 +1,28 @@
+{
+  "_readme": "Hand-edited data for /timeline. After editing, run: node scripts/build-timeline.mjs. 'now' is what is in focus; 'year' is the few things worth remembering from each month (newest first). Text may use [links](/path) and *italics*. Recent weeks are read from changelog/*.md, not from here. The long view (initiatives, roles, books) lives in projects/initiatives.json.",
+  "nowUpdated": "February 2026",
+  "now": [
+    { "title": "Life Itself", "line": "Hubs, research and practice for a wiser, weller world.", "href": "/projects/Life+Itself" },
+    { "title": "Second Renaissance", "line": "Cultural renewal and the possibility of a new civilisational chapter.", "href": "/Second+Renaissance" },
+    { "title": "Over the Mountains", "line": "Writing and conversations on civilisational renewal.", "href": "/projects/Over+the+Mountains" },
+    { "title": "DataHub", "line": "Discover, publish and share data that others can build on.", "href": "/projects/DataHub.io" },
+    { "title": "Flowershow", "line": "Turn Markdown into websites and digital gardens.", "href": "/projects/FlowerShow" },
+    { "title": "Exploring AI", "line": "Learning in the open what AI can do, one experiment at a time.", "href": "/projects/AI+Tried+Today" }
+  ],
+  "recentWeeks": 6,
+  "year": {
+    "2026": [
+      { "month": "Dec", "text": "This site redesigned: a new look, a new [home page](/) and this timeline." },
+      { "month": "Nov", "text": "[Sutras](https://sutras.lifeitself.org/) relaunched as a small library of nine wisdom texts." },
+      { "month": "Nov", "text": "Essays: [The French Wars of Religion in ten minutes](/The+French+Wars+of+Religion+in+ten+minutes) and [The Democrats won. The culture war isn't over](/The+Democrats+won.+The+culture+war+isn't+over)." },
+      { "month": "Sep", "text": "[Reports That Matter](https://reportsthatmatter.org/) grew from six reports to eleven." },
+      { "month": "Sep", "text": "Dug a lake in France." },
+      { "month": "Sep", "text": "Began preparing the [Collective Action course](/projects/Collective+Action+Course)." },
+      { "month": "Aug", "text": "Started keeping a [weekly changelog](/changelog)." },
+      { "month": "Aug", "text": "Essay: [Designing Beautiful Websites with AI](/Designing+Beautiful+Websites+with+AI)." },
+      { "month": "Jun", "text": "Essay: [Is Enlightenment Possible](/Is+Enlightenment+Possible)." },
+      { "month": "Mar", "text": "Essays: [How Much is Enough](/How+Much+is+Enough) and [Open-mindedness and Non-attachment to Views](/Open-mindedness+and+Non-attachment+to+Views)." },
+      { "month": "Jan", "text": "[AI-guided daily planning](/2026-01-27+AI-guided+daily+planning+-+the+progressive-narrowing+experiment): the progressive-narrowing experiment." }
+    ]
+  }
+}

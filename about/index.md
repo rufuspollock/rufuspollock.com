@@ -18,6 +18,8 @@ I've founded a variety of of iniitiatives including [Life Itself][], [Open Knowl
 [Datopian]: https://datopian.com/
 [Open Revolution]: https://openrevolution.net/
 
+What I am doing now and what I have done, by date: [timeline](/timeline).
+
 **More below**
 
 <img src="/images/Rufus_Pollock_square.jpeg"/>
