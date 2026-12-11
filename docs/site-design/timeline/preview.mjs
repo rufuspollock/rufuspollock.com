@@ -11,7 +11,7 @@ const b = await chromium.launch({ executablePath: '/Applications/Google Chrome.a
 for (const [w, h] of [[1440, 900], [390, 844]]) {
   const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: w < 500 ? 2 : 1 });
   const p = await ctx.newPage();
-  await p.goto('https://rufuspollock.com/', { waitUntil: 'load' });
+  await p.goto('https://rufuspollock.com/', { waitUntil: 'domcontentloaded', timeout: 90000 });
   await p.waitForTimeout(2000);
   await p.addStyleTag({ content: fs.readFileSync(root + 'custom.css', 'utf8') });
   await p.evaluate((html) => {
