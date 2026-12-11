@@ -19,6 +19,11 @@ anti = [
  card("rauno-0.jpg","Anti-reference: Rauno Freiberg","rauno.me","The confidence of the single sentence.","The page scrolls sideways and takes over the wheel: craft on show for other designers.", "anti"),
 ]
 before = card("current-0.jpg","Before: rufuspollock.com today","rufuspollock.com","The type, and the words \"pragmatic utopian\".","The empty first screen; the bio at the very bottom.", "anti")
+wide = [
+ card("jencks-img.jpg","Charles Jencks, Evolutionary Tree to the Year 2000 (1971)","jencksfoundation.org","A genealogy of ideas: six streams running left to right through the decades, swelling, merging and splitting, with names set inside them. This is \"how my interests have evolved\" as one picture: open knowledge, data tools, economics, zen and Life Itself as streams that join.","The density; black ground. Ours would be ink and one red on white, with a dozen names, not three hundred."),
+ card("priestley-bio.jpg","Joseph Priestley, A Chart of Biography (1765)","commons.wikimedia.org/wiki/File:PriestleyChart.gif","Each life a thin line over a ruled scale of years, names in script above the lines. The first timeline, and still the calmest: projects as lines with a start and an end, overlaps visible at a glance.","The copperplate script."),
+ card("priestley-history.jpg","Joseph Priestley, A New Chart of History (1769)","commons.wikimedia.org/wiki/File:A_New_Chart_of_History_color.jpg","Bands of soft colour for each strand, widening and narrowing over time. Shows how four themes could be tinted without shouting.","The pastel range; one red and greys would do."),
+]
 motion = [
  card("critchlow2-450.jpg","A living strip","tomcritchlow.com","\"Career and projects\" as a line with dots and years, cards hanging off it: a timeline you can scan in a second. This is the kind of living element that suits a portal and garden.","The green."),
  card("ciechanowski-900.jpg","Motion that explains","ciechanow.ski","When something moves, it is because the reader moved it, and it teaches. The standard for any motion on the site.","Belongs in essays, not on a home page."),
@@ -47,11 +52,14 @@ figcaption p{{margin:0 0 4px;font-size:16.5px;line-height:1.45}} figcaption b{{f
 <p class="note">Small on purpose. Tell me which pull you and which don't, and I widen from there. No directions are named yet.</p>
 <h2>References</h2><div class="grid">{"".join(refs)}</div>
 <h2>A real object</h2>{obj}
+<h2>Widened, after the first reaction: time and lineage</h2>
+<p class="note">Rufus, 11 December: "None of the sites really grab me… If I had one, it would be Andy Matuschak… maybe the layout of the 3 columns is kind of interesting." And on motion: "you might have a timeline on this page showing what I've been up to… a masonry view of my different projects and the covers of them over time, or like almost a genealogy view of my interests, of how they've evolved." So: not more websites. Three charts that draw a life's work in time.</p>
+<div class="grid">{"".join(wide)}</div>
 <h2>Not this</h2><div class="grid">{"".join(anti)}{before}</div>
 <h2>Motion: is any worth it?</h2>
 <div class="view"><p>My view: <b>one living element, everything else still.</b> A home page for reading gains nothing from text that fades in or pages that slide. It can gain from one thing that shows the garden is alive.</p>
 <ul><li><b>Yes:</b> a quiet strip or small graph of recent notes and projects, drawn in ink and red, that responds when you point at it.</li><li><b>Yes, tiny:</b> hover states that feel like paper (an underline that draws, a card that lifts a hair).</li><li><b>Maybe, once:</b> the red initial or rule drawing itself in as the page opens, under a second, never again on scroll.</li><li><b>No:</b> parallax, scroll-jacking, entrance animations on text, 3D. All motion off for readers who ask for reduced motion.</li></ul></div>
 <div class="grid">{"".join(motion)}</div>
-<p class="credit">Screenshots captured 11 December 2026. Doves Press Bible page: public domain, via Wikimedia Commons. Full candidate list: docs/site-design/moodboard/candidates.md.</p>
+<p class="credit">Screenshots captured 11 December 2026. Doves Press Bible page and Priestley charts: public domain, via Wikimedia Commons. Jencks diagram: © Charles Jencks, shown small for reference, from the Jencks Foundation. Full candidate list: docs/site-design/moodboard/candidates.md.</p>
 </main></body></html>'''
 (here/"index.html").write_text(html); print(len(html)//1024, "KB")
