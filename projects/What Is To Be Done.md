@@ -4,8 +4,8 @@ title: "What Is To Be Done"
 description: "An early experiment in working out what the problems of the 21st century are and what to do about them."
 theme: renaissance
 role: "Co-founder"
-start: 2001
-end: 2003
+start: 2002
+end: 2004
 status: archived
 homepage: http://witbd.rufuspollock.com/index.html
 tier: 3
@@ -15,7 +15,7 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-renaissance">
-<p class="proj-meta"><span>Co-founder</span><span>c. 2001–03</span><span>archived</span><span><a href="http://witbd.rufuspollock.com/index.html">witbd.rufuspollock.com/index.html</a></span></p>
+<p class="proj-meta"><span>Co-founder</span><span>c. 2002–04</span><span>archived</span><span><a href="http://witbd.rufuspollock.com/index.html">witbd.rufuspollock.com/index.html</a></span></p>
 <p class="proj-back"><a href="/projects#renaissance">Paradigm change and a second renaissance</a> · <a href="/projects">All projects</a></p>
 </div>
 <!-- project:end -->

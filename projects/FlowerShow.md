@@ -20,7 +20,7 @@ tags: [project]
 <!-- project:start -->
 <div class="proj th-sensemaking">
 <p class="proj-meta"><span>Founder</span><span>c. 2022–</span><span>active</span><span><a href="https://flowershow.app/">flowershow.app</a></span></p>
-<p class="proj-kin">Grew out of <a href="/projects/Datopian">Datopian</a>. Led to <a href="/projects/MarkdownDB">MarkdownDB</a>, <a href="/projects/Reports+that+Matter">Reports That Matter</a> and <a href="/projects/Way+of+Markdown">Way of Markdown</a>.</p>
+<p class="proj-kin">Grew out of <a href="/projects/Datopian">Datopian</a>. Led to <a href="/projects/Reports+that+Matter">Reports That Matter</a>, <a href="/projects/MarkdownDB">MarkdownDB</a> and <a href="/projects/Way+of+Markdown">Way of Markdown</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/flowershow.webp" alt="Screenshot of the Flowershow site" loading="lazy">
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>
 </div>

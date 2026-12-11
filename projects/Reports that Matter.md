@@ -3,14 +3,15 @@ created: 2025-11-09
 title: "Reports That Matter"
 description: "Important public reports, made discoverable, readable and linkable."
 theme: sensemaking
-role: "Creator"
-start: 2025
+role: "Creator; paused 2018, resumed 2025"
+start: 2016
 end:
 status: active
 homepage: https://reportsthatmatter.org/
 from: "FlowerShow"
 tier: 2
-check: true
+pause_start: 2018
+pause_end: 2025
 shot: reports-that-matter
 completed:
 priority:
@@ -24,7 +25,7 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-meta"><span>Creator</span><span>c. 2025–</span><span>active</span><span><a href="https://reportsthatmatter.org/">reportsthatmatter.org</a></span></p>
+<p class="proj-meta"><span>Creator; paused 2018, resumed 2025</span><span>2016–</span><span>active</span><span><a href="https://reportsthatmatter.org/">reportsthatmatter.org</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/FlowerShow">Flowershow</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/reports-that-matter.webp" alt="Screenshot of the Reports That Matter site" loading="lazy">
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>

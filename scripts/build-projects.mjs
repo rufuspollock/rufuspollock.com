@@ -51,7 +51,7 @@ for (const file of files) {
     slug: f.slug || kebab(name), title: f.title || name, line: f.description || '', theme: f.theme, role: f.role || '',
     start: year(f.start), end: year(f.end), status: f.status, url: f.homepage || undefined, page: '/projects/' + name,
     from: f.from || undefined, shot: f.shot || undefined, tier: f.tier == null ? 3 : Number(f.tier), featured: f.featured === true || undefined,
-    lead_end: year(f.lead_end) || undefined, involved_start: year(f.involved_start) || undefined, involved_end: year(f.involved_end) || undefined, check: f.check || undefined,
+    lead_end: year(f.lead_end) || undefined, involved_start: year(f.involved_start) || undefined, pause_start: year(f.pause_start) || undefined, pause_end: year(f.pause_end) || undefined, involved_end: year(f.involved_end) || undefined, check: f.check || undefined,
   };
   if (!T.some(t => t.id === i.theme)) errors.push(`${file}: theme "${i.theme}" is not one of ${T.map(t => t.id).join(', ')}`);
   if (!i.start) errors.push(`${file}: start (a year) is missing`);
@@ -99,7 +99,11 @@ function band() {
 // ----- timeline rows. A bar is up to three segments: solid (leading it), light (less involved), dashed (carries on without me)
 function segments(i) {
   const last = i.end || (i.status === 'complete' ? i.start : NOW);
-  if (i.status !== 'independent') return [['solid', last - i.start + 1]];
+  if (i.status !== 'independent') {
+    const ps = i.pause_start, pe = i.pause_end; // paused after ps, picked up again in pe: nothing drawn in between
+    if (ps && pe && ps >= i.start && pe > ps && pe <= last) return [['solid', ps - i.start + 1], ['gap', pe - ps - 1], ['solid', last - pe + 1]].filter(s => s[1] > 0);
+    return [['solid', last - i.start + 1]];
+  }
   const lead = Math.min(i.lead_end || i.start + 1, last);
   const inv = Math.min(Math.max(i.involved_end || lead, lead), last);
   const back = Math.min(Math.max(i.involved_start || lead, lead), inv); // a gap before coming back in a lesser role
