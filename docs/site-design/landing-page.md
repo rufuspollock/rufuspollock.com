@@ -108,7 +108,7 @@ Rufus, on the published page: "I overall like the color. I like the red. I like 
 
 Scope: the landing page first ("maybe just to the landing page"); the article pages' look stays.
 
-Read as: few words on the first screen; one column; a picture with a hand in it; one colour used boldly; keep the chart. Mood board round 3 (his three sites) is on the board page. Three hero sketches, each a different reading, in `mockups/home/heroes.html` (published: https://claude.ai/artifact/ — see `mockups/home/README.md`): 1 colour field (red, statement, streams as a line drawing); 2 collage (torn paper, portrait, red); 3 the life as the picture (the chart on black as the hero image).
+Read as: few words on the first screen; one column; a picture with a hand in it; one colour used boldly; keep the chart. Mood board round 3 (his three sites) is on the board page. Three hero sketches, each a different reading, in `mockups/home/heroes.html` (published: https://claude.ai/artifact/NFynAjkTen9dxmS9Rza5Jq, slug ac2750d7-ba88-49f2-844a-c206889a01d2): 1 colour field (red, statement, streams as a line drawing); 2 collage (torn paper, portrait, red); 3 the life as the picture (the chart on black as the hero image).
 
 Also done: the home bio now opens the About page (live). Voice edits are drafted beside the originals in `home/voice.md`, not applied.
 
