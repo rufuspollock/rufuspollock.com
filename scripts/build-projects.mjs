@@ -19,7 +19,7 @@ const T = [
   { id: 'design', title: 'Systemic design and social innovation', line: 'Real-world experiments in how we live, organise and work together.' },
 ];
 const STATUS = ['active', 'independent', 'complete', 'archived'];
-const Y0 = 2004, NOW = new Date().getFullYear();
+const NOW = new Date().getFullYear();
 
 // ----- read the pages. Frontmatter fields are read one per line: `key: value`, value a number, true/false, a string or [a, b].
 function value(v) {
@@ -51,7 +51,7 @@ for (const file of files) {
     slug: f.slug || kebab(name), title: f.title || name, line: f.description || '', theme: f.theme, role: f.role || '',
     start: year(f.start), end: year(f.end), status: f.status, url: f.homepage || undefined, page: '/projects/' + name,
     from: f.from || undefined, shot: f.shot || undefined, tier: f.tier == null ? 3 : Number(f.tier), featured: f.featured === true || undefined,
-    lead_end: year(f.lead_end) || undefined, involved_end: year(f.involved_end) || undefined, check: f.check || undefined,
+    lead_end: year(f.lead_end) || undefined, involved_start: year(f.involved_start) || undefined, involved_end: year(f.involved_end) || undefined, check: f.check || undefined,
   };
   if (!T.some(t => t.id === i.theme)) errors.push(`${file}: theme "${i.theme}" is not one of ${T.map(t => t.id).join(', ')}`);
   if (!i.start) errors.push(`${file}: start (a year) is missing`);
@@ -59,7 +59,6 @@ for (const file of files) {
   if (!i.line) errors.push(`${file}: description (one line) is missing`);
   if (!i.role) errors.push(`${file}: role is missing`);
   if (![1, 2, 3].includes(i.tier)) errors.push(`${file}: tier "${f.tier}" is not 1, 2 or 3`);
-  if (i.start && i.start < Y0) errors.push(`${file}: start ${i.start} is before ${Y0}, the first year on the timeline (change Y0 in the script to go earlier)`);
   if (i.start && i.end && i.end < i.start) errors.push(`${file}: end ${i.end} is before start ${i.start}`);
   if (i.featured && i.tier !== 1) errors.push(`${file}: featured needs tier: 1`);
   if (i.shot && !fs.existsSync(path.join(dir, 'catalog-assets', i.shot + '.webp'))) console.warn(`${file}: no screenshot projects/catalog-assets/${i.shot}.webp, none shown`);
@@ -79,6 +78,7 @@ const order = Object.fromEntries(T.map((t, k) => [t.id, k]));
 I.sort((a, b) => order[a.theme] - order[b.theme] || a.start - b.start || a.tier - b.tier || a.title.localeCompare(b.title));
 
 const by = Object.fromEntries(I.map(i => [i.slug, i]));
+const Y0 = Math.min(2004, ...I.map(i => i.start)); // the timeline starts at the earliest project
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 const pageHref = p => encodeURI(p).replace(/%20/g, '+');
@@ -101,11 +101,12 @@ function segments(i) {
   const last = i.end || (i.status === 'complete' ? i.start : NOW);
   if (i.status !== 'independent') return [['solid', last - i.start + 1]];
   const lead = Math.min(i.lead_end || i.start + 1, last);
-  const inv = Math.min(i.involved_end || lead, last);
-  return [['solid', lead - i.start + 1], ['light', inv - lead], ['dashed', last - inv]].filter(s => s[1] > 0);
+  const inv = Math.min(Math.max(i.involved_end || lead, lead), last);
+  const back = Math.min(Math.max(i.involved_start || lead, lead), inv); // a gap before coming back in a lesser role
+  return [['solid', lead - i.start + 1], ['dashed', back - lead], ['light', inv - back], ['dashed', last - inv]].filter(s => s[1] > 0);
 }
 const row = i => `<div class="cat-row t${i.tier} th-${i.theme}"><span class="cat-label">${name(i)}</span><span class="cat-track"><span class="cat-bar y${i.start}">${segments(i).map(([k, w]) => `<i class="${k} w${w}"></i>`).join('')}</span></span></div>`;
-const axis = () => `<div class="cat-row cat-axis" aria-hidden="true"><span class="cat-label"></span><span class="cat-track">${[2005, 2010, 2015, 2020, 2025].filter(y => y <= NOW).map(y => `<b class="y${y}">${y}</b>`).join('')}</span></div>`;
+const axis = () => `<div class="cat-row cat-axis" aria-hidden="true"><span class="cat-label"></span><span class="cat-track">${[2005, 2010, 2015, 2020, 2025].filter(y => y >= Y0 && y <= NOW).map(y => `<b class="y${y}">${y}</b>`).join('')}</span></div>`;
 function timeline(full) {
   const F = I.filter(i => i.featured).sort((a, b) => a.start - b.start);
   const all = T.map(t => `<h3 class="th-${t.id}">${esc(t.title)}</h3>` + inTheme(t.id).sort((a, b) => a.start - b.start || a.tier - b.tier).map(row).join('')).join('');

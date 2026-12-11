@@ -43,7 +43,7 @@ Write each field on one line as `key: value`. Put text in double quotes.
 | `description` | yes | The one line shown under the name, in the catalog and at the top of the page. |
 | `theme` | yes | Area of work: `policy`, `sensemaking`, `renaissance` or `design`. Having this field is what puts a page in the catalog. Titles and order of the themes are at the top of the script. |
 | `role` | yes | Rufus's part, a few words: "Founder", "Co-founder; board member to 2008". |
-| `start` | yes | Year it began (2004 or later: the timeline starts there). |
+| `start` | yes | Year it began. The timeline starts at the earliest one. |
 | `end` | no | Year it ended. Leave empty if it carries on. A `complete` project with no `end` shows its start year only (a book: "2018"). |
 | `status` | yes | `active` (Rufus still works on it), `independent` (it carries on without him), `complete` (finished as intended, such as a book or a board term) or `archived` (stopped or shelved). |
 | `homepage` | no | Its own site, such as `https://ckan.org/`. |
@@ -51,7 +51,8 @@ Write each field on one line as `key: value`. Put text in double quotes.
 | `tier` | no | `1` major (shown as a card), `2` notable (shown in the list), `3` small (shown in the "Also" line). Defaults to 3. |
 | `featured` | no | `true` for the few shown first on `/projects` and in the short timeline (six today). Needs `tier: 1`. |
 | `lead_end` | no | For `status: independent`: last year Rufus led it. The bar is solid until then. |
-| `involved_end` | no | For `status: independent`: last year of lesser involvement. The bar is lighter until then and dashed after. With neither field the bar is solid for two years, then dashed. |
+| `involved_start` | no | For `status: independent`: the year Rufus came back in a lesser role, such as a board seat, after a gap. The bar is dashed between `lead_end` and this year. Leave out if there was no gap. |
+| `involved_end` | no | For `status: independent`: last year of lesser involvement. The bar is lighter until then and dashed after (the organisation carries on without him). With no `lead_end` either, the bar is solid for two years, then dashed. Example, Open Knowledge Foundation: `start: 2004`, `lead_end: 2015`, `involved_start: 2018`, `involved_end: 2020`. |
 | `check` | no | Facts awaiting Rufus's confirmation. `true`: the years are an estimate, printed with "c."; role or lineage may be too. A list such as `[involved_end]` names the doubtful fields only (and is passed into `initiatives.json` as a list). Remove once confirmed. |
 | `slug` | no | Short id used in `initiatives.json` and by the home page chart. Defaults to the file name in lower case with hyphens. Set it only to keep an old id stable. |
 | `shot` | no | Name of a screenshot in `projects/catalog-assets/` (without `.webp`), shown on the project's page. |
@@ -76,5 +77,5 @@ Other frontmatter on a page (`created`, `tags`, `code`, anything else) is left a
 
 ## History
 
-- 2026-12-11: the old `project/` folder (16 pages from the earlier site) was folded into `projects/`, with redirects from `/project/*` in `config.json`. Text carried over is marked "From the earlier version of this site". Five of those pages (Core Datasets, Crowdcrafting, Open Data Index, OpenTrials, What Is To Be Done) have no `theme` yet, so they are notes, not catalog entries, until Rufus says what his role was.
+- 2026-12-11: the old `project/` folder (16 pages from the earlier site) was folded into `projects/`, with redirects from `/project/*` in `config.json`. Text carried over is marked "From the earlier version of this site". Two of those pages (Crowdcrafting, OpenTrials) have no `theme` yet, so they are notes, not catalog entries, until Rufus says what his role was.
 - 2026-12-11: the screenshot gallery (`projects/catalog.html`, `catalog.css`) was removed and redirects to `/projects`. Its screenshots stay in `projects/catalog-assets/` and appear on project pages through `shot`. The gallery was built in the planning repo from `portfolio/catalog-data.json`; do not sync it here again.
