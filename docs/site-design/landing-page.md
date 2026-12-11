@@ -83,3 +83,17 @@ A fresh subagent critiqued the first draft. Taken: the why moved down to one lin
 - **Tone: plainer is allowed.** "I sometimes think I use rather fancy language… you could write more in my tone [of the older essays] and I think that tone mixed with like Thich Nhat Hanh in a way… friendly, but warm, accessible, but yet authoritative, clear, rigorous." So the rule "restructure, don't rewrite" is relaxed: home page text may be edited towards that voice. Every changed sentence is shown to Rufus beside the original before it ships.
 - **Now: left off** the home page ("You can leave now off").
 - **Garden and recent posts should be presented better.** Whether the blog listing works in Flowershow and how to list recent posts is "a different question… maybe we need to resurrect the blog folder". The home page gets the best garden / recent-writing section it can with what works today; the blog listing itself is a follow-up.
+
+## Built (2026-12-11)
+
+Rufus picked layout B, streams ("Build B"), after two mood board rounds (`moodboard/`) and three mockups (`mockups/home/`).
+
+- `index.md`: `layout: plain`, all of Rufus's text kept (typos fixed, bare URLs replaced by the chart). The hero is a `<header>`, not a `<section>`: the lessflowery theme hides an `h1` that opens a page's first section.
+- Streams chart: static SVG written into `index.md` between the `streams` markers by `docs/site-design/home/build-home.py`, from the catalog's `projects/initiatives.json` (tiers 1 and 2). Rerun it when that data changes. On phones the chart is replaced by four short lists.
+- `js/home.js` (frontmatter `scripts:`): pointing at a name lights its line of descent. `custom.css`: section "HOME", all scoped to `.home`.
+- Preview before publishing: `docs/site-design/home/preview.mjs` puts the local page inside the live site's chrome and takes the screenshots (`screenshots/home-landing-*`).
+- Message test passed: a fresh reader shown only the first screen at 1440 named Rufus, "pragmatic utopian", Open Knowledge Foundation and Open Definition, and chose a project on the chart as the next click. Its criticisms: bio dense with bold; the nav has many entries.
+
+Not verifiable until published: the `list` block for recent writing (`from: /`, `where: { tags: [post] }`, `view: compact`, `limit: 6`) and its styling; that Flowershow passes the inline SVG and its `data-` attributes through unchanged. Check both on the first publish.
+
+Open: chart positions for entries the catalog marks `check: true` (unconfirmed years); the "Selected" writing list is the agent's pick; `/timeline` does not exist yet, so the chart's second link goes to `/changelog`; the old page's link to an `ancestors` page was dead (404) and has been dropped with the sentence that carried it.
