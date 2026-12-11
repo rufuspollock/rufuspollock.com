@@ -24,6 +24,12 @@ wide = [
  card("priestley-bio.jpg","Joseph Priestley, A Chart of Biography (1765)","commons.wikimedia.org/wiki/File:PriestleyChart.gif","Each life a thin line over a ruled scale of years, names in script above the lines. The first timeline, and still the calmest: projects as lines with a start and an end, overlaps visible at a glance.","The copperplate script."),
  card("priestley-history.jpg","Joseph Priestley, A New Chart of History (1769)","commons.wikimedia.org/wiki/File:A_New_Chart_of_History_color.jpg","Bands of soft colour for each strand, widening and narrowing over time. Shows how four themes could be tinted without shouting.","The pastel range; one red and greys would do."),
 ]
+own = [
+ card("own-openrev.jpg","Open Revolution","openrevolution.net","A field of yellow, six words (\"We dream of an open world\"), one ink dandelion. Almost no text on the first screen, and you remember it.","Yellow belongs to the book."),
+ card("own-devspaces.jpg","Developmental Spaces","developmentalspaces.org","A watercolour road made by a person's hand, beside five words. The handmade picture is the character.","Needs an illustrator; cannot be faked."),
+ card("own-seeds.jpg","Seeds of Renaissance","seedsofrenaissance.org","Torn paper, an old photograph, a field of rapeseed through the tear. Collage: cheap to make, unmistakably human.","The all-capitals display face."),
+ card("own-seeds-top.jpg","Seeds of Renaissance, first screen","seedsofrenaissance.org","One sentence, set huge, with two words in red. Nothing else on the screen.","Capitals; the signup form."),
+]
 motion = [
  card("critchlow2-450.jpg","A living strip","tomcritchlow.com","\"Career and projects\" as a line with dots and years, cards hanging off it: a timeline you can scan in a second. This is the kind of living element that suits a portal and garden.","The green."),
  card("ciechanowski-900.jpg","Motion that explains","ciechanow.ski","When something moves, it is because the reader moved it, and it teaches. The standard for any motion on the site.","Belongs in essays, not on a home page."),
@@ -55,6 +61,9 @@ figcaption p{{margin:0 0 4px;font-size:16.5px;line-height:1.45}} figcaption b{{f
 <h2>Widened, after the first reaction: time and lineage</h2>
 <p class="note">Rufus, 11 December: "None of the sites really grab me… If I had one, it would be Andy Matuschak… maybe the layout of the 3 columns is kind of interesting." And on motion: "you might have a timeline on this page showing what I've been up to… a masonry view of my different projects and the covers of them over time, or like almost a genealogy view of my interests, of how they've evolved." So: not more websites. Three charts that draw a life's work in time.</p>
 <div class="grid">{"".join(wide)}</div>
+<h2>Round 3: your own sites, which have character</h2>
+<p class="note">Rufus, 11 December, on the built page: "a lot of text on one page… I'm not sure I think the multiple column model works so well… you might want more imagery… lacks a bit of character. It's a little bit dull, a little bit kind of AI-esque… I like the visualization. That's the most grabbing thing… Open Revolution has this yellow, Developmental Spaces has this kind of handcrafted image quality… the Seeds of Renaissance feeling, but they all have some character… And I have quite a lot of character as a person." What the three share: a first screen with very few words, one handmade picture, and one colour used boldly.</p>
+<div class="grid">{"".join(own)}</div>
 <h2>Not this</h2><div class="grid">{"".join(anti)}{before}</div>
 <h2>Motion: is any worth it?</h2>
 <div class="view"><p>My view: <b>one living element, everything else still.</b> A home page for reading gains nothing from text that fades in or pages that slide. It can gain from one thing that shows the garden is alive.</p>

@@ -101,3 +101,15 @@ Open: chart positions for entries the catalog marks `check: true` (unconfirmed y
 ## Published (2026-12-11)
 
 Rufus: "Yes, publish". Merged to `main` and live at https://rufuspollock.com/. Checked on the live site at 1440 and 390: the `list` block renders (six most recent `post` pages), the inline SVG chart and its hover work, no sideways scroll, no script errors. One fix after going live: the list block's rows styled to match the Selected column (it is a `<section class="list-component">`, so it had picked up the home page's section spacing). `screenshots/home-landing-after-*` are from the live site.
+
+## Feedback on the live page, and round 2 (2026-12-11)
+
+Rufus, on the published page: "I overall like the color. I like the red. I like it for the writing in general. It's quite clean. But for the landing page… particularly in the hero section. There's a lot of content, a lot of text on one page… I'm not sure I think the multiple column model works so well… you might want more imagery. And I just feel the page lacks a bit of character. It's a little bit dull, a little bit kind of AI-esque. It's better than what I had before… I like the visualization. That's the most grabbing thing, and it's helpful of giving a sense of the overall things I've done… you could look at other sites that I have… Open Revolution has this yellow, Developmental Spaces has this kind of handcrafted image quality… the Seeds of Renaissance feeling, but they all have some character… And I have quite a lot of character as a person."
+
+Scope: the landing page first ("maybe just to the landing page"); the article pages' look stays.
+
+Read as: few words on the first screen; one column; a picture with a hand in it; one colour used boldly; keep the chart. Mood board round 3 (his three sites) is on the board page. Three hero sketches, each a different reading, in `mockups/home/heroes.html` (published: https://claude.ai/artifact/ — see `mockups/home/README.md`): 1 colour field (red, statement, streams as a line drawing); 2 collage (torn paper, portrait, red); 3 the life as the picture (the chart on black as the hero image).
+
+Also done: the home bio now opens the About page (live). Voice edits are drafted beside the originals in `home/voice.md`, not applied.
+
+Honest limit: the site has two usable photographs of Rufus and no illustration of its own. Character of the Developmental Spaces kind needs a picture made by a person (an illustrator, or photographs Rufus supplies).
