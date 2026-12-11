@@ -83,6 +83,7 @@ showSidebar: false
 <li><span class="tl-when">Dec</span><div><p>This site redesigned: a new look, a new <a href="/">home page</a> and this timeline.</p></div></li>
 <li><span class="tl-when">Nov</span><div><p><a href="https://sutras.lifeitself.org/">Sutras</a> relaunched as a small library of nine wisdom texts.</p></div></li>
 <li><span class="tl-when"></span><div><p>Essays: <a href="/The+French+Wars+of+Religion+in+ten+minutes">The French Wars of Religion in ten minutes</a> and <a href="/The+Democrats+won.+The+culture+war+isn't+over">The Democrats won. The culture war isn't over</a>.</p></div></li>
+<li><span class="tl-when"></span><div><p>In San Francisco, meeting with Commonweal.</p></div></li>
 <li><span class="tl-when">Sep</span><div><p><a href="https://reportsthatmatter.org/">Reports That Matter</a> grew from six reports to eleven.</p></div></li>
 <li><span class="tl-when"></span><div><p>Dug a lake in France.</p></div></li>
 <li><span class="tl-when"></span><div><p>Began preparing the <a href="/projects/Collective+Action+Course">Collective Action course</a>.</p></div></li>
