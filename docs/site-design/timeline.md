@@ -139,6 +139,19 @@ A and C are close: C is A's list turned newest-first and run on from the changel
 
 Guessed for the sketches only, not facts: Flowershow from 2022, maths from 2000, OpenSpending to 2015, Transparency Board to 2012. All carry a red ? on the page.
 
+## Overlap with the projects catalog (open, Rufus to decide)
+
+Noted 2026-12-11 from the catalog session (branch `claude/projects-catalog-80aecd`, brief `docs/site-design/catalog.md`). Its `/projects` page has a bar timeline of initiative spans from 2004, which is this brief's long view, and its `projects/initiatives.json` (38 initiatives with start, end, theme, lead and involvement end) would duplicate the years in `data/timeline.yml`.
+
+Rufus's feedback there, his words: prefers "the classic rectangular timeline compared to landing page"; likes "the genealogical aspect" and "being able to see a lot"; wants bars coloured by theme "so you can see my focus"; where he is no longer involved the bar should "become lighter color and then even dashed so org exists but i am not involved"; home page and that page "consistent in design".
+
+What that means here, if he agrees to the catalog session's proposed split:
+
+- **One data file for initiative spans:** `projects/initiatives.json`. `data/timeline.yml` keeps only what is not an initiative: roles, fellowships, education, books, writing, plus the now and this-year lines.
+- **One long-view chart, built once**, used on `/projects`, `/timeline` and (simplified) the home page. His feedback points to Bands (option B) as that chart, coloured by theme, fading and dashed after he steps back.
+- **This page owns** Now, Recent and This year, and lays the non-initiative entries alongside the shared chart.
+- He is also considering merging the two sessions.
+
 ## What's fixed
 
 - Reading System look: Cormorant Garamond, Newsreader, Instrument Sans, red `#c8281e`; new rules go in a marked section of `custom.css`.
