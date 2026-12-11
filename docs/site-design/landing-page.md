@@ -113,3 +113,11 @@ Read as: few words on the first screen; one column; a picture with a hand in it;
 Also done: the home bio now opens the About page (live). Voice edits are drafted beside the originals in `home/voice.md`, not applied.
 
 Honest limit: the site has two usable photographs of Rufus and no illustration of its own. Character of the Developmental Spaces kind needs a picture made by a person (an illustrator, or photographs Rufus supplies).
+
+## Round 3: the easier fix (2026-12-11)
+
+Rufus, on the three hero sketches: "I'm not convinced by either of these yet… we need probably to do more mood boarding… on the website as a whole. Yeah, I think we've kind of got a decent landing page for now. It's just a bit busy… maybe a bigger picture of me on the right, Rufus Pollock, Pragmatic Utopian, and then have… my bio in the section below larger… my work… could have a heading, my work, and have its own section… these things could be alternating sides, and a classic like layout of a website with actual imagery with them would enhance it a lot without doing a redesign of the actual theme, which is a deeper work."
+
+Built on the branch (not yet on main): hero is name, epithet, the first bio sentence, three calls to action and a large portrait; About section with the rest of the bio set large; My work with its own heading; the four areas and the two why essays each beside a picture, sides alternating. Pictures are all from this repo or Rufus's own sites, in `images/home/`. Each area's text is cut to its first sentence, with two to four project names under it. The About text is turned into the first person to match the rest of the page. Screenshots: `screenshots/home-landing-r3-*`.
+
+Still open, as its own piece of work: a mood board for the look of the whole site. The hero sketches are parked.

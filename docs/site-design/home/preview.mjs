@@ -24,6 +24,8 @@ if (!before) {
 for (const [w, h] of [[1440, 900], [390, 844]]) {
   const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: w < 500 ? 2 : 1 });
   const p = await ctx.newPage();
+  // pictures not yet published are served from the working copy
+  await p.route('**/images/home/**', r => { const f = root + 'images/home/' + r.request().url().split('/images/home/')[1]; return fs.existsSync(f) ? r.fulfill({ path: f }) : r.continue(); });
   await p.goto('https://rufuspollock.com/', { waitUntil: 'load' });
   await p.waitForTimeout(2000);
   if (!before) {
@@ -38,6 +40,7 @@ for (const [w, h] of [[1440, 900], [390, 844]]) {
     }, home);
     if (w === 1440) console.log('site-body children were:', info);
     await p.addScriptTag({ content: fs.readFileSync(root + 'js/home.js', 'utf8') });
+    await p.evaluate(async () => { for (const i of document.querySelectorAll('.home img')) { i.loading = 'eager'; if (!i.complete) await new Promise(r => { i.onload = i.onerror = r; }); } });
     await p.waitForTimeout(1200);
   }
   const tag = before ? 'before' : 'after';
@@ -48,7 +51,7 @@ for (const [w, h] of [[1440, 900], [390, 844]]) {
     const el = await p.$('.home-work'); await el.screenshot({ path: `${out}/home-after-1440-hover.jpg`, type: 'jpeg', quality: 80 });
     console.log(JSON.stringify(await p.evaluate(() => ({ hot: document.querySelector('.home-streams').classList.contains('is-hot'), on: document.querySelectorAll('.hs-e.is-on').length, lines: document.querySelectorAll('.hs-lin.is-on').length, h1: getComputedStyle(document.querySelector('.home h1')).fontSize, overflowX: document.documentElement.scrollWidth > innerWidth }))));
   }
-  if (!before && w === 390) console.log(JSON.stringify(await p.evaluate(() => ({ overflowX: document.documentElement.scrollWidth, bioTop: Math.round(document.querySelector('.home-bio').getBoundingClientRect().top), tagTop: Math.round(document.querySelector('.home-tag').getBoundingClientRect().top), svgShown: getComputedStyle(document.querySelector('.home-streams')).display }))));
+  if (!before && w === 390) console.log(JSON.stringify(await p.evaluate(() => ({ overflowX: document.documentElement.scrollWidth, svgShown: getComputedStyle(document.querySelector('.home-streams')).display }))));
   await ctx.close();
 }
 await b.close();
