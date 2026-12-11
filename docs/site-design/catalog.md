@@ -1,6 +1,6 @@
 # Catalog of initiatives: brief
 
-Status: draft for Rufus's OK (2026-12-11). Part of the site design epic (`rp-8td`, task `rp-8td.8`). Process: the `designing-look-and-feel` skill. The look is settled (Reading System, see `brief.md`), so this brief covers content, structure and presentation only.
+Status: agreed and built on branch `claude/projects-catalog-80aecd` (2026-12-11); decisions at the end. Part of the site design epic (`rp-8td`, task `rp-8td.8`). Process: the `designing-look-and-feel` skill. The look is settled (Reading System, see `brief.md`), so this brief covers content, structure and presentation only.
 
 ## Goal
 
@@ -69,3 +69,11 @@ By the four areas already on the home page, in this order: tools for sensemaking
 - No entry states a fact Rufus has not confirmed.
 - The home page can show a slice (tier 1) from the same file.
 - `docs/catalog.md` documents how to update.
+
+## Decisions (Rufus, 2026-12-11)
+
+- **Presentation:** option A (six featured, then everything by theme) "with expansion to B": a six-line timeline that opens to all initiatives. "C i don't like but i do like the genealogical aspect".
+- **Timeline bars** are coloured by theme "so you can see my focus". Where he is no longer involved the bar should "become lighter color and then even dashed so org exists but i am not involved" (Open Knowledge Foundation is the case in point).
+- **Long view consolidated here** ("yes consolidate"): one data file and one long-view chart, owned by the catalog; the timeline page keeps now, recent and this year and embeds the chart.
+- **Not settled, to keep experimenting:** he prefers "the classic rectangular timeline compared to landing page" but likes the genealogy and "being able to see a lot"; in the long run the home page and this page should be consistent, the home page perhaps a simplified version of the same visualisation. Tracked in Beads under `rp-8td.8`.
+- **Still open:** the data check (years, roles, lineage), pictures, the old gallery, and what a fuller catalog entry should carry ("we may want more of a catalog").
