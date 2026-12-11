@@ -4,6 +4,7 @@ subtitle: A History in Bits of Bits in History
 author: Rufus Pollock
 date: 2009-02-26
 version: v0.1
+scripts: /js/reading.js
 ---
 
 <h1 style="font-size: 130%; font-style: italic;">A History in Bits of Bits in History</h1>
