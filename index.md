@@ -11,8 +11,8 @@ scripts: /js/home.js
 <header class="home-hero">
 <div class="home-name">
 <h1>Rufus Pollock</h1>
-<p class="home-epithet">pragmatic utopian</p>
-<p class="home-one">A researcher, writer and entrepreneur exploring the intersection of <strong>culture, consciousness, and systems change</strong>.</p>
+<p class="home-epithet">Inquiry and action for a radically wiser world</p>
+<p class="home-one">Hi, I’m a researcher, writer and entrepreneur exploring the intersection of <strong>culture, consciousness, and systems change</strong>.</p>
 <p class="home-cta"><a class="home-btn" href="/about">More about me</a><a href="/contact">Contact</a><a href="/newsletter">Newsletter</a></p>
 </div>
 <img class="home-portrait" src="/images/home/portrait.jpg" alt="Rufus Pollock" width="801" height="801" />
@@ -34,7 +34,7 @@ scripts: /js/home.js
 <p class="home-note"><span class="home-hint">Four streams, twenty years. Point at a name to trace what it grew from and what grew from it. </span><a href="/projects">All projects</a> · <a href="/changelog">What I am doing now</a></p>
 <div class="home-rows">
 <div class="home-row">
-<img src="/images/home/open-world-talk.jpg" alt="Rufus on stage in front of a slide reading An Open World" loading="lazy" />
+<img src="/images/home/open-revolution.jpg" alt="Cover of The Open Revolution: a dandelion shedding seeds on a yellow ground, with the words We dream of an open world" loading="lazy" />
 <div>
 <h3>Information Policy &amp; Knowledge Societies</h3>
 <p>Designing the principles, institutions, and policies for information commons and open knowledge societies.</p>
@@ -101,7 +101,7 @@ limit: 6
 <div class="home-row">
 <img src="/images/home/network.jpg" alt="A map of Europe drawn only by its lights and connections" loading="lazy" />
 <div>
-<h2>Grappling with Complexity</h2>
+<h2>The wisdom gap</h2>
 <p>Our civilisation stands at a threshold. We have created technologies and systems of unprecedented power and complexity. But we lack the wisdom and tools to wield them. Growing ecological, social and spiritual crises threaten the very existence of life on earth.</p>
 <p>And beneath them lies a deeper fracture: a crisis in how we see ourselves and the world: a crisis of <em>sensemaking</em>, in how we perceive, value, and make meaning together. This is a moment that calls for a radical renewal, a <a href="https://secondrenaissance.net">civilizational renaissance</a>.</p>
 <p>My efforts focus on how we can integrate <strong>inner and outer transformation</strong>. I want to support shifts in consciousness, culture and systems that can profoundly evolve our societies.</p>

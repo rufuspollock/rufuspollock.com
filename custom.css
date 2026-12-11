@@ -216,7 +216,7 @@ body { background: var(--rs-bg); color: var(--rs-ink); font-family: var(--rs-tex
 /* hero: name, epithet, one line and the calls to action on the left; a large portrait on the right */
 .home .home-hero { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; padding: 48px 0 64px; }
 .home h1 { font-family: var(--rs-display); font-weight: 600; font-size: clamp(60px, 8.2vw, 124px); line-height: .92; letter-spacing: -.02em; margin: 0; color: var(--rs-ink); }
-.home .home-epithet { font-family: var(--rs-display); font-style: italic; font-weight: 500; font-size: clamp(30px, 3.8vw, 54px); line-height: 1.05; color: var(--rs-accent); margin: .15em 0 0; }
+.home .home-epithet { font-family: var(--rs-display); font-style: italic; font-weight: 500; font-size: clamp(28px, 3.3vw, 46px); line-height: 1.05; color: var(--rs-accent); margin: .25em 0 0; max-width: 13em; text-wrap: balance; }
 .home .home-one { font-size: 23px; line-height: 1.4; color: var(--rs-ink2); max-width: 24em; margin: 28px 0 0; }
 .home .home-one strong { color: var(--rs-ink); }
 .home .home-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; margin: 32px 0 0; font-family: var(--rs-ui); font-size: 15px; font-weight: 500; }
