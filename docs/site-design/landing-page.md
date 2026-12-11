@@ -97,3 +97,7 @@ Rufus picked layout B, streams ("Build B"), after two mood board rounds (`moodbo
 Not verifiable until published: the `list` block for recent writing (`from: /`, `where: { tags: [post] }`, `view: compact`, `limit: 6`) and its styling; that Flowershow passes the inline SVG and its `data-` attributes through unchanged. Check both on the first publish.
 
 Open: chart positions for entries the catalog marks `check: true` (unconfirmed years); the "Selected" writing list is the agent's pick; `/timeline` does not exist yet, so the chart's second link goes to `/changelog`; the old page's link to an `ancestors` page was dead (404) and has been dropped with the sentence that carried it.
+
+## Published (2026-12-11)
+
+Rufus: "Yes, publish". Merged to `main` and live at https://rufuspollock.com/. Checked on the live site at 1440 and 390: the `list` block renders (six most recent `post` pages), the inline SVG chart and its hover work, no sideways scroll, no script errors. One fix after going live: the list block's rows styled to match the Selected column (it is a `<section class="list-component">`, so it had picked up the home page's section spacing). `screenshots/home-landing-after-*` are from the live site.
