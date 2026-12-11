@@ -19,7 +19,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-policy">
-<p class="proj-line">The international non-profit for open data and open knowledge.</p>
 <p class="proj-meta"><span>Founder; led it 2004–2015</span><span>2004–</span><span>now independent</span><span><a href="https://okfn.org/">okfn.org</a></span></p>
 <p class="proj-kin">Led to <a href="/projects/Open+Definition">Open Definition</a>, <a href="/projects/Open+Shakespeare+and+Open+Literature">Open Shakespeare and Open Literature</a>, <a href="/projects/CKAN">CKAN</a>, <a href="/projects/Open+Data+Commons">Open Data Commons</a>, <a href="/projects/OpenSpending">Where Does My Money Go? and OpenSpending</a>, <a href="/projects/Is+It+Open+Data">Is It Open Data?</a>, <a href="/projects/The+Public+Domain+Review">The Public Domain Review</a> and <a href="/projects/School+of+Data">School of Data</a>.</p>
 <p class="proj-back"><a href="/projects#policy">Information policy and open knowledge</a> · <a href="/projects">All projects</a></p>

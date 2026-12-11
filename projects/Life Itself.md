@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-renaissance">
-<p class="proj-line">Hubs, research and practice for a wiser, weller world.</p>
 <p class="proj-meta"><span>Co-founder</span><span>2015–</span><span>active</span><span><a href="https://lifeitself.org/">lifeitself.org</a></span></p>
 <p class="proj-kin">Led to <a href="/projects/Life+Itself+Hubs">Life Itself Hubs</a>, <a href="/projects/Second+Renaissance+initiative">Second Renaissance</a> and <a href="/projects/Sutras">Sutras</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/life-itself.webp" alt="Screenshot of the Life Itself site" loading="lazy">

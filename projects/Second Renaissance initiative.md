@@ -19,7 +19,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-renaissance">
-<p class="proj-line">Exploring cultural renewal and the possibility of a new civilisational chapter.</p>
 <p class="proj-meta"><span>Co-initiator</span><span>c. 2023–</span><span>active</span><span><a href="https://secondrenaissance.net/">secondrenaissance.net</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Life+Itself">Life Itself</a>. Led to <a href="/projects/Metacrisis.info">Metacrisis.info</a>, <a href="/projects/Over+the+Mountains">Over the Mountains</a> and <a href="/projects/Collective+Action+Course">Collective Action course</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/second-renaissance.webp" alt="Screenshot of the Second Renaissance site" loading="lazy">

@@ -15,7 +15,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-policy">
-<p class="proj-line">The reference definition of what “open” means for data, content and knowledge.</p>
 <p class="proj-meta"><span>Author and initiator</span><span>2005–</span><span>now independent</span><span><a href="https://opendefinition.org/">opendefinition.org</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Open+Knowledge+Foundation">Open Knowledge Foundation</a>.</p>
 <p class="proj-back"><a href="/projects#policy">Information policy and open knowledge</a> · <a href="/projects">All projects</a></p>

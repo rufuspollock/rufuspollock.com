@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-design">
-<p class="proj-line">A residential programme in the practices of a wiser way of living.</p>
 <p class="proj-meta"><span>Co-founder</span><span>c. 2025–</span><span>active</span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Life+Itself+Hubs">Life Itself Hubs</a>.</p>
 <p class="proj-back"><a href="/projects#design">Systemic design and social innovation</a> · <a href="/projects">All projects</a></p>

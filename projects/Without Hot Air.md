@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">Clear thinking about climate, energy and the numbers that matter.</p>
 <p class="proj-meta"><span>Site creator</span><span>c. 2025–</span><span>active</span><span><a href="https://withouthotair.org/">withouthotair.org</a></span></p>
 <img class="proj-shot" src="/projects/catalog-assets/without-hot-air.webp" alt="Screenshot of the Without Hot Air site" loading="lazy">
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>

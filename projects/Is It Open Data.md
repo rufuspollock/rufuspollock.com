@@ -17,7 +17,6 @@ tags: [project, archive]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">Ask data holders whether their material is open, and record the answer in public.</p>
 <p class="proj-meta"><span>Creator</span><span>c. 2008–12</span><span>archived</span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Open+Knowledge+Foundation">Open Knowledge Foundation</a>.</p>
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>

@@ -17,7 +17,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">An online journal of curiosities from the history of art, literature and ideas.</p>
 <p class="proj-meta"><span>Helped start it at Open Knowledge Foundation</span><span>c. 2011–</span><span>now independent</span><span><a href="https://publicdomainreview.org/">publicdomainreview.org</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Open+Knowledge+Foundation">Open Knowledge Foundation</a>.</p>
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>

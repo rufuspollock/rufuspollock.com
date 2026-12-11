@@ -14,7 +14,6 @@ tags: [project, archive]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">A collaborative database of economic models.</p>
 <p class="proj-meta"><span>Creator</span><span>2007–09</span><span>archived</span></p>
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>
 </div>

@@ -168,7 +168,7 @@ function facts(i) {
   const kin = [i.from ? `Grew out of ${name(by[i.from])}.` : '', kids.length ? `Led to ${list(kids.map(name))}.` : ''].filter(Boolean).join(' ');
   const t = T.find(t => t.id === i.theme);
   const shot = i.shot && fs.existsSync(path.join(dir, 'catalog-assets', i.shot + '.webp')) ? `<img class="proj-shot" src="/projects/catalog-assets/${i.shot}.webp" alt="Screenshot of the ${esc(i.title)} site" loading="lazy">` : '';
-  return `<div class="proj th-${i.theme}">\n<p class="proj-line">${esc(i.line)}</p>\n<p class="proj-meta"><span>${esc(i.role)}</span><span>${years(i)}</span><span>${state(i)}</span>${i.url ? `<span><a href="${i.url}">${esc(host(i.url))}</a></span>` : ''}</p>\n${kin ? `<p class="proj-kin">${kin}</p>\n` : ''}${shot ? shot + '\n' : ''}<p class="proj-back"><a href="/projects#${t.id}">${esc(t.title)}</a> · <a href="/projects">All projects</a></p>\n</div>`;
+  return `<div class="proj th-${i.theme}">\n<p class="proj-meta"><span>${esc(i.role)}</span><span>${years(i)}</span><span>${state(i)}</span>${i.url ? `<span><a href="${i.url}">${esc(host(i.url))}</a></span>` : ''}</p>\n${kin ? `<p class="proj-kin">${kin}</p>\n` : ''}${shot ? shot + '\n' : ''}<p class="proj-back"><a href="/projects#${t.id}">${esc(t.title)}</a> · <a href="/projects">All projects</a></p>\n</div>`;
 }
 for (const i of I) {
   const p = path.join(root, i.page.slice(1) + '.md'), A = '<!-- project:start -->', B = '<!-- project:end -->';

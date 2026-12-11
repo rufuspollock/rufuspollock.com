@@ -15,7 +15,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">Showing citizens where public money goes, first in the UK and then worldwide.</p>
 <p class="proj-meta"><span>Co-founder</span><span>2007–</span><span>now independent</span><span><a href="https://www.openspending.org/">openspending.org</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Open+Knowledge+Foundation">Open Knowledge Foundation</a>.</p>
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>

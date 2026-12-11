@@ -17,7 +17,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-renaissance">
-<p class="proj-line">An introduction to the connected crises beneath our global challenges.</p>
 <p class="proj-meta"><span>Creator</span><span>c. 2025–</span><span>active</span><span><a href="https://metacrisis.info/">metacrisis.info</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Second+Renaissance+initiative">Second Renaissance</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/metacrisis.webp" alt="Screenshot of the Metacrisis.info site" loading="lazy">

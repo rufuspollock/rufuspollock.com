@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">A JavaScript framework for building data portals and data-rich sites.</p>
 <p class="proj-meta"><span>Creator</span><span>c. 2020–</span><span>active</span><span><a href="https://www.portaljs.com/">portaljs.com</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Datopian">Datopian</a>.</p>
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>

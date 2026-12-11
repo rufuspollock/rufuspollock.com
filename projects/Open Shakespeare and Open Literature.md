@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">Complete works, annotation and tools in the open: an early demonstration of open knowledge.</p>
 <p class="proj-meta"><span>Creator</span><span>c. 2005–12</span><span>archived</span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Open+Knowledge+Foundation">Open Knowledge Foundation</a>.</p>
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>

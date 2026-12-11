@@ -15,7 +15,6 @@ tags: [project, archive]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">Build your own index of global development, beyond GDP.</p>
 <p class="proj-meta"><span>Creator</span><span>c. 2011–13</span><span>archived</span></p>
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>
 </div>

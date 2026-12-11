@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-policy">
-<p class="proj-line">The first legal licences written for open data, including the licence OpenStreetMap uses.</p>
 <p class="proj-meta"><span>Brought into Open Knowledge Foundation</span><span>c. 2007–</span><span>now independent</span><span><a href="https://opendatacommons.org/">opendatacommons.org</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Open+Knowledge+Foundation">Open Knowledge Foundation</a>.</p>
 <p class="proj-back"><a href="/projects#policy">Information policy and open knowledge</a> · <a href="/projects">All projects</a></p>

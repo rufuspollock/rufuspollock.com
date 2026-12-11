@@ -14,7 +14,6 @@ tags: [project, archive, policy]
 
 <!-- project:start -->
 <div class="proj th-policy">
-<p class="proj-line">Research and advocacy against extending copyright on sound recordings in the UK and EU.</p>
 <p class="proj-meta"><span>Researcher and advocate</span><span>2005–10</span><span>complete</span></p>
 <p class="proj-back"><a href="/projects#policy">Information policy and open knowledge</a> · <a href="/projects">All projects</a></p>
 </div>

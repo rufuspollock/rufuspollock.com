@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-renaissance">
-<p class="proj-line">Writing and conversations on civilisational renewal.</p>
 <p class="proj-meta"><span>Author</span><span>2025–</span><span>active</span><span><a href="https://overthemountains.substack.com/">overthemountains.substack.com</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Second+Renaissance+initiative">Second Renaissance</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/over-the-mountains.webp" alt="Screenshot of the Over the Mountains site" loading="lazy">

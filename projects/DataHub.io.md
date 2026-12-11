@@ -23,7 +23,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">Discover, publish and share data that others can build on.</p>
 <p class="proj-meta"><span>Founder</span><span>c. 2010–</span><span>active</span><span><a href="https://datahub.io/">datahub.io</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/CKAN">CKAN</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/datahub.webp" alt="Screenshot of the DataHub site" loading="lazy">

@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-renaissance">
-<p class="proj-line">The concepts and connections in Ken Wilber’s integral theory.</p>
 <p class="proj-meta"><span>Creator</span><span>c. 2025–</span><span>active</span><span><a href="https://wilber.wiki/">wilber.wiki</a></span></p>
 <img class="proj-shot" src="/projects/catalog-assets/wilber-wiki.webp" alt="Screenshot of the Wilber Wiki site" loading="lazy">
 <p class="proj-back"><a href="/projects#renaissance">Paradigm change and a second renaissance</a> · <a href="/projects">All projects</a></p>

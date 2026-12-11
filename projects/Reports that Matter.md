@@ -24,7 +24,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">Important public reports, made discoverable, readable and linkable.</p>
 <p class="proj-meta"><span>Creator</span><span>c. 2025–</span><span>active</span><span><a href="https://reportsthatmatter.org/">reportsthatmatter.org</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/FlowerShow">Flowershow</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/reports-that-matter.webp" alt="Screenshot of the Reports That Matter site" loading="lazy">

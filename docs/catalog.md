@@ -40,7 +40,7 @@ Write each field on one line as `key: value`. Put text in double quotes.
 | Field | Needed | Meaning |
 |---|---|---|
 | `title` | yes | Name shown in the catalog and as the page heading. Defaults to the file name. |
-| `description` | yes | The one line shown under the name. |
+| `description` | yes | The one line shown under the name, in the catalog and at the top of the page. |
 | `theme` | yes | Area of work: `policy`, `sensemaking`, `renaissance` or `design`. Having this field is what puts a page in the catalog. Titles and order of the themes are at the top of the script. |
 | `role` | yes | Rufus's part, a few words: "Founder", "Co-founder; board member to 2008". |
 | `start` | yes | Year it began (2004 or later: the timeline starts there). |
@@ -63,7 +63,7 @@ Other frontmatter on a page (`created`, `tags`, `code`, anything else) is left a
 `node scripts/build-projects.mjs` reads every `projects/*.md` that has a `theme` and rewrites:
 
 - `projects/index.md`: the catalog page. Never edit by hand.
-- The facts block on each project page, between `<!-- project:start -->` and `<!-- project:end -->`: the line, role, years, status, site, what it grew out of and led to. Text outside the markers is yours and is never touched.
+- The facts block on each project page, between `<!-- project:start -->` and `<!-- project:end -->`: role, years, status, site, what it grew out of and led to. Text outside the markers is yours and is never touched.
 - `projects/initiatives.json`: the same data in one file, read by `docs/site-design/home/build-home.py` for the home page chart. Generated: do not edit.
 - The long-view chart in any page listed in the script's `EMBEDS` that has `<!-- longview:start -->` / `<!-- longview:end -->` markers (the timeline page, once it is merged; skipped with a message until then).
 - The year classes at the end of `custom.css`.

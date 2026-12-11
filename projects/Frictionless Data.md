@@ -16,7 +16,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">Simple, open standards for packaging and describing data, so it moves without friction.</p>
 <p class="proj-meta"><span>Creator</span><span>c. 2011–</span><span>now independent</span><span><a href="https://frictionlessdata.io/">frictionlessdata.io</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/CKAN">CKAN</a>.</p>
 <p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>

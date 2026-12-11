@@ -17,7 +17,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-sensemaking">
-<p class="proj-line">The power of plain text for writing, publishing and sharing knowledge.</p>
 <p class="proj-meta"><span>Author</span><span>c. 2026–</span><span>active</span><span><a href="https://wayofmarkdown.com/">wayofmarkdown.com</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/FlowerShow">Flowershow</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/wayofmarkdown.webp" alt="Screenshot of the Way of Markdown site" loading="lazy">

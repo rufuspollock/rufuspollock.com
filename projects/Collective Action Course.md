@@ -17,7 +17,6 @@ tags: [project]
 
 <!-- project:start -->
 <div class="proj th-renaissance">
-<p class="proj-line">Why cooperation fails, and how we make it work at larger scales.</p>
 <p class="proj-meta"><span>Author and teacher</span><span>2026–</span><span>active</span><span><a href="https://secondrenaissance.net/course/collective-action">secondrenaissance.net/course/collective-action</a></span></p>
 <p class="proj-kin">Grew out of <a href="/projects/Second+Renaissance+initiative">Second Renaissance</a>.</p>
 <img class="proj-shot" src="/projects/catalog-assets/collective-action.webp" alt="Screenshot of the Collective Action course site" loading="lazy">
