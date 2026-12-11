@@ -1,12 +1,25 @@
 ---
 created: 2026-08-30
 title: "YourTopia"
-subtitle: "Global development beyond GDP"
-start: "2011"
+description: "Build your own index of global development, beyond GDP."
+theme: sensemaking
+role: "Creator"
+start: 2011
+end: 2013
 status: archived
-homepage: http://yourtopia.net/
+tier: 3
+check: true
+subtitle: "Global development beyond GDP"
 tags: [project, archive]
 ---
+
+<!-- project:start -->
+<div class="proj th-sensemaking">
+<p class="proj-line">Build your own index of global development, beyond GDP.</p>
+<p class="proj-meta"><span>Creator</span><span>c. 2011–13</span><span>archived</span></p>
+<p class="proj-back"><a href="/projects#sensemaking">Tools for sensemaking</a> · <a href="/projects">All projects</a></p>
+</div>
+<!-- project:end -->
 
 Let people build their own indexes of global development using their own weightings for key factors like GDP or literacy — the Human Development Index, but with your weights.
 

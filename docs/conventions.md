@@ -160,10 +160,9 @@ see the `research-note` skill in
   (`life-itself/content`, `promotion-inbox.md`) so it can be promoted
   elsewhere: link, hook, suggested channels.
 
-## Not yet written
+## Projects
 
-- **Projects data model** — the frontmatter schema and lifecycle for `/projects`
-  entries (status, dates, links, historical-CV entries).
+Every project or initiative is one page in `projects/`, and its frontmatter is the data: `title`, `description`, `theme`, `role`, `start`, `end`, `status`, `homepage`, `from`, `tier`. A page with a `theme` is in the `/projects` catalog; the catalog page, the timeline chart and the home page chart are generated from these fields with `node scripts/build-projects.mjs`. Full schema, template and lifecycle: `docs/catalog.md`.
 
 ## Related
 

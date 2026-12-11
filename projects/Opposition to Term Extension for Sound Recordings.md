@@ -1,11 +1,24 @@
 ---
 created: 2026-08-30
 title: "Opposition to Term Extension for Sound Recordings"
-start: "2005"
-end: "2010"
-status: archived
+description: "Research and advocacy against extending copyright on sound recordings in the UK and EU."
+theme: policy
+role: "Researcher and advocate"
+start: 2005
+end: 2010
+status: complete
+tier: 3
+slug: term-extension
 tags: [project, archive, policy]
 ---
+
+<!-- project:start -->
+<div class="proj th-policy">
+<p class="proj-line">Research and advocacy against extending copyright on sound recordings in the UK and EU.</p>
+<p class="proj-meta"><span>Researcher and advocate</span><span>2005–10</span><span>complete</span></p>
+<p class="proj-back"><a href="/projects#policy">Information policy and open knowledge</a> · <a href="/projects">All projects</a></p>
+</div>
+<!-- project:end -->
 
 Policy research and advocacy — as a researcher, expert and advocate — against copyright term extension for sound recordings.
 

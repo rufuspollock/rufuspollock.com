@@ -301,6 +301,78 @@
     {
       "from": "/zen",
       "to": "/Zen"
+    },
+    {
+      "from": "/project",
+      "to": "/projects"
+    },
+    {
+      "from": "/project/openknowledge",
+      "to": "/projects/Open+Knowledge+Foundation"
+    },
+    {
+      "from": "/project/opendefinition",
+      "to": "/projects/Open+Definition"
+    },
+    {
+      "from": "/project/opendatacommons",
+      "to": "/projects/Open+Data+Commons"
+    },
+    {
+      "from": "/project/ckan",
+      "to": "/projects/CKAN"
+    },
+    {
+      "from": "/project/openliterature",
+      "to": "/projects/Open+Shakespeare+and+Open+Literature"
+    },
+    {
+      "from": "/project/openspending",
+      "to": "/projects/OpenSpending"
+    },
+    {
+      "from": "/project/publicdomainreview",
+      "to": "/projects/The+Public+Domain+Review"
+    },
+    {
+      "from": "/project/frictionlessdata",
+      "to": "/projects/Frictionless+Data"
+    },
+    {
+      "from": "/project/schoolofdata",
+      "to": "/projects/School+of+Data"
+    },
+    {
+      "from": "/project/datahub",
+      "to": "/projects/DataHub.io"
+    },
+    {
+      "from": "/project/coredatasets",
+      "to": "/projects/Core+Datasets"
+    },
+    {
+      "from": "/project/crowdcrafting",
+      "to": "/projects/Crowdcrafting"
+    },
+    {
+      "from": "/project/opendataindex",
+      "to": "/projects/Open+Data+Index"
+    },
+    {
+      "from": "/project/opentrials",
+      "to": "/projects/OpenTrials"
+    },
+    {
+      "from": "/project/witbd",
+      "to": "/projects/What+Is+To+Be+Done"
+    },
+    {
+      "from": "/projects/catalog.html",
+      "to": "/projects"
+    },
+    {
+      "from": "/projects/catalog",
+      "to": "/projects"
     }
   ]
 }

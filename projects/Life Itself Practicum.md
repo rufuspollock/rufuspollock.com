@@ -1,3 +1,28 @@
+---
+created: 2026-12-11
+title: "Life Itself Practicum"
+description: "A residential programme in the practices of a wiser way of living."
+theme: design
+role: "Co-founder"
+start: 2025
+end:
+status: active
+from: "Life Itself Hubs"
+tier: 2
+check: true
+slug: practicum
+tags: [project]
+---
+
+<!-- project:start -->
+<div class="proj th-design">
+<p class="proj-line">A residential programme in the practices of a wiser way of living.</p>
+<p class="proj-meta"><span>Co-founder</span><span>c. 2025–</span><span>active</span></p>
+<p class="proj-kin">Grew out of <a href="/projects/Life+Itself+Hubs">Life Itself Hubs</a>.</p>
+<p class="proj-back"><a href="/projects#design">Systemic design and social innovation</a> · <a href="/projects">All projects</a></p>
+</div>
+<!-- project:end -->
+
 Life Itself Practicum is a practice ground for living and working towards a radically wiser world.
 
 https://news.lifeitself.org/p/life-itself-practicum-autumn-2025
