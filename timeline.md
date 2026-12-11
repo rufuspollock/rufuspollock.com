@@ -29,24 +29,48 @@ showSidebar: false
 <h2>Recent weeks</h2>
 <p class="tl-note">What shipped, week by week, from the <a href="/changelog">changelog</a>.</p>
 <ol class="tl-rows">
+<li><a class="tl-when" href="/changelog/2026-12-07">7 – 13 Dec<i> 2026</i></a><div>
+<p><strong><a href="https://openrevolution.net/">Open Revolution</a></strong> The whole book can now be read online, chapter by chapter, on a redesigned site set like a book.</p>
+<p><strong>rufuspollock.com</strong> This site has a redesigned home page and a new look for reading.</p>
+<p><strong><a href="https://developmentalspaces.org">Developmental Spaces</a></strong> The site is called Developmental Spaces again, and Archipelago has moved in with a redrawn map.</p>
+<p><strong><a href="https://givewiser.org">GiveWiser</a></strong> A new home page and a new look, taken from Van Gogh's Almond Blossom.</p>
+<p><strong><a href="https://seedsofrenaissance.org/search">Seeds of Renaissance</a></strong> You can now search the whole site, including podcast transcripts, blog posts, papers and courses.</p>
+<p><strong>Leafdesk</strong> A first preview of a desktop reader for EPUBs, Markdown books and PDF papers.</p>
+</div></li>
+<li><a class="tl-when" href="/changelog/2026-11-30">30 Nov – 6 Dec<i> 2026</i></a><div>
+<p><strong><a href="https://seedsofrenaissance.org/blog/cultivating-community-and-movement">Seeds of Renaissance</a></strong> I published a new essay on how small, values-led communities grow and last, drawing on evidence and history since the 1650s.</p>
+<p><strong><a href="https://collectiveaction.fyi/">Collective Action</a></strong> The site has a new look drawn from Gerd Arntz's 1930s picture statistics, and new pages on Moloch and the collective action problem.</p>
+<p><strong><a href="https://wisdomandai.org/">Wisdom and AI</a></strong> The home page now opens with four questions about AI, each with what people disagree about and what we suggest.</p>
+<p><strong><a href="https://datadeck.datahub.io">DataDeck</a></strong> DataDeck 0.1.0 is out, with a Mac app and first preview builds for Windows and Linux.</p>
+<p><strong><a href="https://web3.lifeitself.org">Making Sense of Crypto and Web3</a></strong> A new, lighter design, with a clickable map of every claim made for crypto.</p>
+<p><strong><a href="https://alexander.wiki/roadmap">Alexander Wiki</a></strong> Every stop on the roadmap through Christopher Alexander's ideas is now open.</p>
+<p><strong><a href="https://wilber.wiki/changelog">Wilber Wiki</a></strong> A new concept page and figure explain Wilber's orders of perspective, from 1st-person to 5th-person.</p>
+<p><strong><a href="https://lifeitself.org/ai">Life Itself</a></strong> Our position on AI is updated for 2026.</p>
+<p><strong>Skills</strong> New skills for AI agents on planning, closing work with evidence, and making explainers.</p>
+</div></li>
+<li><a class="tl-when" href="/changelog/2026-11-23">23 – 29 Nov<i> 2026</i></a><div>
+<p><strong><a href="https://alexander.wiki">Alexander Wiki</a></strong> A new wiki on Christopher Alexander went live, with a page for each of the 253 patterns in <em>A Pattern Language</em>.</p>
+<p><strong><a href="https://seedsofrenaissance.org/vision">Seeds of Renaissance</a></strong> A new Vision page tells our story as crisis, diagnosis, outlook and treatment.</p>
+<p><strong><a href="https://datadeck.datahub.io">DataDeck</a></strong> A new desktop app for opening and querying data files, and for keeping the data stories you find.</p>
+<p><strong><a href="https://datahub.io/blog/javascript-table-library-bakeoff">DataHub</a></strong> A new blog post compares JavaScript table libraries by building the same table nine times.</p>
+<p><strong><a href="https://collective-action.seedsofrenaissance.org/course">Collective Action course</a></strong> The first run of Intro to Collective Action is complete, and every chapter is now a page you can read.</p>
+<p><strong><a href="https://sutras.lifeitself.org">Sutras</a></strong> The home page now opens with two ink paintings that slowly fade into each other.</p>
+<p><strong><a href="https://lifeitself.org/#theory-of-change">Life Itself</a></strong> The home page now shows our theory of change as a clear diagram.</p>
+</div></li>
 <li><a class="tl-when" href="/changelog/2026-11-16">16 – 22 Nov<i> 2026</i></a><div>
 <p><strong><a href="https://sutras.lifeitself.org/changelog/2026-11-21-sutras-relaunch">Sutras</a></strong> Relaunched as a small library of wisdom texts.</p>
 </div></li>
-<li><a class="tl-when" href="/changelog/2026-09-14">14 – 20 Sep<i> 2026</i></a><div>
-<p><strong><a href="https://wilber.wiki/changelog">Wilber Wiki</a></strong> Added a selective reading guide and a guide to Wilber's five phases and the Kosmos trilogy.</p>
+<li><a class="tl-when" href="/changelog/2026-11-09">9 – 15 Nov<i> 2026</i></a><div>
+<p><strong><a href="https://reportsthatmatter.org/changelog">Reports That Matter</a></strong> A big week for the archive: the whole Stern Review is now on the site, along with Volume I of the Duelfer Report on Iraq's weapons.</p>
+<p><strong><a href="https://datahub.io/blog/us-measles-2026">DataHub</a></strong> Four new data stories on the blog: US measles, US inflation, China's CO2 emissions and Arctic sea ice.</p>
+<p><strong><a href="https://wisdomandai.org">Wisdom and AI</a></strong> The paper now shows its argument as tree images that you can download and share.</p>
+<p><strong><a href="https://seedsofrenaissance.org/blog/the-field-between-us">Seeds of Renaissance website</a></strong> The podcast has its first series page: The Field Between Us, four conversations between me and Elizabeth Debold.</p>
+<p><strong>Tree render</strong> A new skill turns a question or hypothesis tree into a clean, Coggle-style image for web pages and reports.</p>
 </div></li>
-<li><a class="tl-when" href="/changelog/2026-09-07">7 – 13 Sep<i> 2026</i></a><div>
-<p><strong>Lake digging (France)</strong> Completed digging the lake at the France property on 11 September, after work from 28 August to 11 September.</p>
-<p><strong><a href="https://reportsthatmatter.org/changelog">Reports That Matter</a></strong> A cluster of fidelity fixes to the scanned-report pipeline.</p>
-<p><strong><a href="https://github.com/life-itself/collective-action">Collective Action Course</a></strong> A course-prep push.</p>
-</div></li>
-<li><a class="tl-when" href="/changelog/2026-08-31">31 Aug – 6 Sep<i> 2026</i></a><div>
-<p><strong>Lake digging (France)</strong> Continued digging the lake at the France property, begun on 28 August and completed on 11 September.</p>
-<p><strong><a href="https://reportsthatmatter.org/changelog">Reports That Matter</a></strong> Archive grew from six reports to eleven, fixed the Litvinenko report's paragraphs being misread as quotations.</p>
-<p><strong><a href="https://reasoncommons.com/changelog">Reason Commons</a></strong> Redesigned the landing page and navigation, made dashboard views linkable.</p>
-<p><strong>CRM for Life Itself</strong> Shipped a reusable branded signup service for courses and lists.</p>
-<p><strong><a href="https://datahub.io">DataHub</a></strong> Shipped two visualization bakeoff demos comparing libraries for data tables and line charts.</p>
-<p><strong><a href="https://github.com/rufuspollock/marketing/blob/main/changelog.md">Marketing</a></strong> Added shared agent instructions and changelog support to the central marketing repo.</p>
+<li><a class="tl-when" href="/changelog/2026-11-02">2 – 8 Nov<i> 2026</i></a><div>
+<p><strong><a href="https://datahub.io/blog/solar-overtakes-wind">DataHub</a></strong> Two new data stories on the blog: solar overtook wind in 2025, and birth rates are below replacement in most of the world.</p>
+<p><strong><a href="https://reportsthatmatter.org/changelog">Reports That Matter</a></strong> Added the Stern Review on the Economics of Climate Change, starting with its 27-page Executive Summary and our introduction.</p>
+<p><strong><a href="https://seedsofrenaissance.org/learn">Seeds of Renaissance website</a></strong> A new Learn page is the place to go deeper: three short essays, two white papers to start with, the ecosystem map and the glossary.</p>
 </div></li>
 </ol>
 <p class="tl-more"><a href="/changelog">Every week in the changelog</a></p>
