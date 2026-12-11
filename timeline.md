@@ -59,6 +59,8 @@ showSidebar: false
 </div></li>
 <li><a class="tl-when" href="/changelog/2026-11-16">16 – 22 Nov<i> 2026</i></a><div>
 <p><strong><a href="https://sutras.lifeitself.org/changelog/2026-11-21-sutras-relaunch">Sutras</a></strong> Relaunched as a small library of wisdom texts.</p>
+<p><strong><a href="https://reportsthatmatter.org/changelog">Reports That Matter</a></strong> Every paragraph of all 24 reports can now be downloaded as one dataset, 64,618 rows in all.</p>
+<p><strong><a href="https://github.com/rufuspollock/skills">Agent skills</a></strong> Three new skills for AI agents, and the repository has moved to my own account.</p>
 </div></li>
 <li><a class="tl-when" href="/changelog/2026-11-09">9 – 15 Nov<i> 2026</i></a><div>
 <p><strong><a href="https://reportsthatmatter.org/changelog">Reports That Matter</a></strong> A big week for the archive: the whole Stern Review is now on the site, along with Volume I of the Duelfer Report on Iraq's weapons.</p>
