@@ -1,5 +1,6 @@
 ---
 title: "Ubernomics: Platform Monopolies & How to Fix Them"
+scripts: /js/reading.js
 ---
 
 *First version: Dec 2016, updated Feb 2018*
