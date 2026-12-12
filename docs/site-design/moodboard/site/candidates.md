@@ -72,3 +72,7 @@ Full-size renders of the book pages are not kept in the repo (copyright); the bo
 ### Critique before showing (round two)
 
 A fresh subagent reviewed the render as art director. Applied: Give Wiser cropped to the picture alone; Cosmos recaptured on its row of paintings; the ancestors picture and the Nature of Order spread made smaller; a larger scan of the Whole Earth Catalog page, shown beside the cover; the Nearing cover pulled (a 222 px thumbnail) and said so in the lede; captions cut back to what is visible (verdicts and biography removed). Not applied: dropping one of the three Alexander books (Rufus asked for all three); adding and-now's own site (a dark portfolio grid, nothing to take). Still missing, as the critique said: Nearing inside pages, and anything showing hands-on work or inner practice.
+
+### Rufus's reaction to round two (2026-12-12)
+
+Word for word in `docs/site-design/feel-outflow-2026-12-12.md` (third message). In short: the books and people give feel and story, not design. Give Wiser picture does not grab him and he does not much like its design feel. Old Life Itself picture: not the layout, but the crisp, beautiful photographs and the colours ("a richness… a warmth… a kind of precision"; built by Sylvie). *Living the Good Life* is text only; nothing to show. Next: the feel (`docs/site-design/feel.md`), then pictures chosen against it.

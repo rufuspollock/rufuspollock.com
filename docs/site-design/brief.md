@@ -39,6 +39,8 @@ Across all kinds, the design must cover what goes inside a page: portraits and o
 
 ## The feel (draft, for Rufus to correct)
 
+**2026-12-12:** Rufus said the site does not have the feel yet. A second draft, written from his own words, is in `feel.md` and awaits his correction; the first draft below stands until he agrees the new one.
+
 No feel has been written down for this site yet, and the skill puts it before any visual. A first attempt, built on the tension the home page itself names: rigorous inquiry and inner life, "inner and outer transformation".
 
 - **Phrase:** "Clear mind, open heart." The exactness of a scholar's page with the stillness of a contemplative one.
