@@ -47,3 +47,28 @@ Captured with Playwright and system Chrome at 1440×900 (`capture.mjs` for the w
 A fresh subagent reviewed the first draft as an art director. Applied: Long Now swapped for Pioneer Works (the set was too much diagram and geometry, no colour ground); the "before" now shows the home page halfway down, with its yellow panel, so it is fair; Low-tech and Works in Progress re-cropped (no sliced text, no cookie bars, heads in frame); the Byrne book photograph dropped, the proof shown large; captions cut back to what the pictures show. Not applied: swapping Works in Progress for the Public Domain Review (held instead).
 
 Published board: https://claude.ai/artifact/RbQfjkodXmbiWwrCFS2nuW (slug c72933ad-c596-473c-9274-05e923024df1; republish the same page). Rufus's reaction (2026-12-12): logged word for word in `docs/site-design/feel-outflow-2026-12-12.md`. In short: the feel has to be settled before pictures; Low-tech layout liked ("we're showing things") but not the punk; Pioneer Works "not really"; "an element" of Works in Progress; Sengai not convincing. He named the Nearings' *Living the Good Life*, Christopher Alexander's books, and-now.co.uk and a picture he is making for Give Wiser (old world to new) as things to look at.
+
+## Round two (12 December 2026, after the first reaction)
+
+Rufus said yes to a second small board and pointed at: his Give Wiser hero picture, *A Pattern Language*, *The Timeless Way of Building*, *The Nature of Order*, his heroes, and the old Life Itself picture of inspirations (https://old.lifeitself.org/assets/lifeitself-landingpage.webp). His words are in `docs/site-design/feel-outflow-2026-12-12.md`.
+
+| Candidate | Status | Note |
+|---|---|---|
+| Give Wiser home page hero (givewiser.org) | kept | Piranesi ruin turning into Lorenzetti's worked landscape. Captured live at scroll 380. |
+| Old Life Itself landing picture (by Sylvie) | kept | Circular cluster of people and places. |
+| *A Pattern Language*, pattern 159 | kept | Two spreads (opening; "Therefore" and sketches), rendered from Rufus's own PDF at reduced size. Zen View (134) and Sitting Wall (243) also rendered; held. |
+| *The Timeless Way of Building* | kept | A full-page photograph spread and a text spread with the italic lines. The two portraits spread (pdf pages 60–61) held. |
+| *The Nature of Order*, book one | kept | Local Symmetries spread (pdf pages 280–281). The half-timbered house spread (230–231) held. Colour plates not yet looked at. |
+| Whole Earth Catalog, Fall 1968 | kept | Cover and the page reviewing *Notes on the Synthesis of Form* and *On Growth and Form*. Internet Archive, open scan. |
+| William Morris, *News from Nowhere*, Kelmscott 1892 | kept | Frontispiece, public domain (Wikimedia Commons). The theorist who ran a workshop and a press. |
+| Nearings, *Living the Good Life* | pulled after critique | Cover only, 222 px wide (Open Library), too small to show. Internet Archive copies are lending-only, so no inside pages. Ask Rufus for photographs of his copy. |
+| Cosmos Institute (And—Now) | kept | Old paintings as essay pictures; "philosopher-builders". |
+| Roots of Progress Institute (And—Now) | kept | One tall painted picture of a future, on cream. |
+| Colossus, Forethought, Niskanen Center, Joe Carlsmith (And—Now) | held | Captured. Colossus: big black-and-white portraits. Forethought: red line drawing on a grid, techy. Niskanen: policy-shop tiles. Carlsmith: plain thinker's site, text only. |
+| Ken Wilber's diagrams | dropped | Rufus named the feel as "too abstract, too engineering"; the only free images are Wikipedia users' redrawings, not Wilber's own, so not shown as an anti-reference. |
+
+Full-size renders of the book pages are not kept in the repo (copyright); the board's reduced spreads are in `img/r2-*.jpg`. Captures: `raw/round2/`, scripts `capture-round2.mjs` and `spread.mjs`.
+
+### Critique before showing (round two)
+
+A fresh subagent reviewed the render as art director. Applied: Give Wiser cropped to the picture alone; Cosmos recaptured on its row of paintings; the ancestors picture and the Nature of Order spread made smaller; a larger scan of the Whole Earth Catalog page, shown beside the cover; the Nearing cover pulled (a 222 px thumbnail) and said so in the lede; captions cut back to what is visible (verdicts and biography removed). Not applied: dropping one of the three Alexander books (Rufus asked for all three); adding and-now's own site (a dark portfolio grid, nothing to take). Still missing, as the critique said: Nearing inside pages, and anything showing hands-on work or inner practice.

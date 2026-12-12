@@ -51,6 +51,50 @@ anti = [
   "The nerve of the yellow.", "Yellow bars, a black donation box, a side column and a dotted ground, all competing with the first paragraph.", "anti"),
 ]
 
+# Round two (12 Dec, after Rufus's first reaction): what he pointed at, and books that are both manual and vision.
+yours = [
+ ref([("r2-gw.jpg","Give Wiser home page: a grey engraving of a ruined wall turning into a coloured fresco of worked fields")],
+  "Your picture on Give Wiser", "home page", "givewiser.org",
+  "Two old pictures joined into one: a grey engraved ruin on the left fades into a coloured landscape of fields on the right, and a tangle of fine roots runs under both.",
+  "The soft, misty edges where the picture meets the page.", "full"),
+ ref([("r2-ancestors.jpg","A loose circle of small photographs of people and places, with orange leaves scattered among them")],
+  "The picture from the old Life Itself site", "ancestors and inspirations", "old.lifeitself.org",
+  "Faces, rooms, a beach and a forest, all small and held in a loose circle, with orange leaves drifting through. No lines, no boxes, no ranking.",
+  "The faces are too small to recognise, and nothing says who they are.", "mid"),
+]
+books = [
+ ref([("r2-apl-open.jpg","A Pattern Language, pattern 159: title, a photograph of a room, then the problem in bold"),("r2-apl-therefore.jpg","A Pattern Language, pattern 159: the instruction in bold and two hand sketches")],
+  "Christopher Alexander and others, A Pattern Language (1977)", "pattern 159, Light on Two Sides of Every Room", "",
+  "Every pattern has the same parts in the same order: a number and a name, one photograph, the problem in bold, the argument, the instruction in bold, a hand sketch. A small page with wide margins, and three little marks between the parts.",
+  "The small grey type of the argument."),
+ ref([("r2-tw-photos.jpg","The Timeless Way of Building: two full-page photographs facing each other"),("r2-tw-text.jpg","The Timeless Way of Building: a text spread with italic lines between the paragraphs")],
+  "Christopher Alexander, The Timeless Way of Building (1979)", "a photograph spread and a text spread", "",
+  "Photographs fill the whole page, with no caption and no frame. In the text, short lines in italic stand between the paragraphs and state each step of the argument.",
+  "The grey of the printing."),
+ ref([("r2-noo.jpg","The Nature of Order, book one: a diagram of scattered dots in a ring pattern, facing a full photograph of frost crystals")],
+  "Christopher Alexander, The Nature of Order, book one (2002)", "Local Symmetries", "",
+  "A diagram of dots and a photograph of frost crystals face each other at the same size. Two columns of text, and a small ornament above the heading.",
+  "The letter-spaced capitals in the headings.", "mid2"),
+ ref([("r2-wec-cover.jpg","Whole Earth Catalog, Fall 1968: black cover with a photograph of the Earth"),("r2-wec-page.jpg","Whole Earth Catalog, Fall 1968: an inside page reviewing books, with cut-out pictures and drawings")],
+  "Whole Earth Catalog (Fall 1968)", "cover and a page inside", "",
+  "On the cover, the whole Earth on black, and under it 'access to tools'. Inside, each book is shown as an object, with its own drawings, a price and where to get it.",
+  "The crowding and the tiny type.", "wec"),
+ ref([("r2-morris.jpg","Frontispiece of News from Nowhere: a woodcut of a stone house and garden path inside a border of leaves, with a block of capital letters below")],
+  "William Morris, News from Nowhere (Kelmscott Press, 1892)", "frontispiece", "",
+  "One house with a path to its door, inside a border of leaves, and under it a block of capitals saying what the book is. Picture, border and words are cut as one block.",
+  "The medieval dress: the leaf border and the heavy letters.", "small"),
+]
+andnow = [
+ ref([("r2-cosmos.jpg","Cosmos Institute home page, scrolled: a text column, a video, and a row of old paintings for the essays")],
+  "Cosmos Institute", "the essays list on the home page; made by And—Now", "cosmos-institute.org",
+  "An old painting as the picture for each new essay: a row of them makes the list of essays.",
+  "The blue wash."),
+ ref([("r2-roots.jpg","Roots of Progress Institute home page: a tall painted picture of a rocket and towers beside a short statement")],
+  "Roots of Progress Institute", "home page; made by And—Now", "rootsofprogress.org",
+  "One tall painted picture of a hoped-for future, beside a short statement in plain type on cream.",
+  "The future shown as rockets and towers."),
+]
+
 html = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>rufuspollock.com: whole-site mood board</title>
 <meta name="claude:search" content="A small mood board for the look of a whole personal website: home, essays, projects and lists. Large screenshots of three editorial sites, each shown as two pages, and three things made on paper in the nineteenth century, each with a line on what to take and what to leave. The current site comes first as before, and two anti-references come last.">
@@ -65,7 +109,7 @@ h2{{font:600 34px/1.05 "Cormorant Garamond",serif;margin:88px 0 0;padding-top:20
 .ref{{margin-top:44px}} .ref+.ref{{margin-top:76px}}
 .pics{{display:grid;gap:20px;align-items:start}} .pics.n2{{grid-template-columns:1fr 1fr}} .pics.n3{{grid-template-columns:1fr 1fr 1fr}}
 .pics.n3.before{{grid-template-columns:1fr 1fr}}
-.pics.n1.full{{max-width:1180px}}
+.pics.n1.full{{max-width:none}} .pics.n1.small{{max-width:620px}} .pics.n1.mid{{max-width:760px}} .pics.n1.mid2{{max-width:940px}} .pics.n2.wec{{max-width:1000px}} h1.r1{{margin-top:140px;padding-top:28px;border-top:3px solid var(--ink);font-size:44px}}
 .pics img{{display:block;width:100%;min-width:0;border:1px solid var(--rule)}}
 .pair{{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}} .pair .ref{{margin-top:44px}}
 @media(max-width:820px){{.pics.n2,.pics.n3,.pics.n3.before,.pair{{grid-template-columns:1fr}}}}
@@ -74,12 +118,17 @@ h2{{font:600 34px/1.05 "Cormorant Garamond",serif;margin:88px 0 0;padding-top:20
 .credit{{margin-top:88px;padding-top:16px;border-top:1px solid var(--rule);font:13px/1.5 "Instrument Sans",sans-serif;color:var(--muted);max-width:60em}}
 </style></head><body><main>
 <h1>Whole-site mood board</h1>
-<p class="lede">Six things to look at for the look of the whole site, not only the home page: three sites, each shown as two of its pages, and three things made on paper. The feel they are judged against: <em>clear mind, open heart</em>.</p>
-<p class="note">Small on purpose, and no directions are named. The earlier board was writers' and technologists' own sites; none grabbed you. These are places where a hand and a point of view carry across every page. Tell me which pull you, which don't, and where to look further.</p>
+<p class="lede">Round two. You said the feel has to come first, and you named what you love: the Nearings, Christopher Alexander, the picture you made for Give Wiser, and the old Life Itself picture of the people who inspire you. So this round is those, and two more books of the same kind. <em>Living the Good Life</em> is missing: I could only find a small picture of its cover.</p>
+<p class="note">Pictures only; no directions are named. Round one is kept below. Tell me which pull you and which don't.</p>
+<h2>Two pictures of yours</h2>{"".join(yours)}
+<h2>Books that are a manual and a vision</h2>{"".join(books)}
+<h2>Two sites made by And—Now</h2><div class="pair">{"".join(andnow)}</div>
+<h1 class="r1">Round one</h1>
+<p class="note">The first six, shown earlier on 12 December. Your reaction: you like how Low-tech Magazine shows things, but not its punk; Pioneer Works is not you; there is an element of Works in Progress; Sengai does not convince.</p>
 <h2>Before</h2>{before}
 <h2>Three sites, two pages each</h2>{"".join(refs)}
 <h2>Three things on paper</h2>{"".join(objs)}
 <h2>Not this</h2><div class="pair">{"".join(anti)}</div>
-<p class="credit">Screenshots taken 12 December 2026. Byrne's Euclid, the Du Bois charts (Library of Congress) and Sengai's painting (Idemitsu Museum of Arts) are in the public domain, via Wikimedia Commons.</p>
+<p class="credit">Screenshots taken 12 December 2026. Book pages are from Rufus's own copies and are shown for reference; the Whole Earth Catalog pages are from the Internet Archive and Wikimedia Commons. The Morris frontispiece, Byrne's Euclid, the Du Bois charts (Library of Congress) and Sengai's painting (Idemitsu Museum of Arts) are in the public domain, via Wikimedia Commons.</p>
 </main></body></html>'''
 (here/"index.html").write_text(html); print(len(html)//1024, "KB")
