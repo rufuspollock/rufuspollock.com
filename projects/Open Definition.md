@@ -10,6 +10,8 @@ status: independent
 homepage: https://opendefinition.org/
 from: "Open Knowledge Foundation"
 tier: 2
+check: [lead_end]
+lead_end: 2015
 tags: [project]
 ---
 

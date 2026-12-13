@@ -51,7 +51,7 @@ for (const file of files) {
     slug: f.slug || kebab(name), title: f.title || name, line: f.description || '', theme: f.theme, role: f.role || '',
     start: year(f.start), end: year(f.end), status: f.status, url: f.homepage || undefined, page: '/projects/' + name,
     from: f.from || undefined, shot: f.shot || undefined, tier: f.tier == null ? 3 : Number(f.tier), featured: f.featured === true || undefined,
-    lead_end: year(f.lead_end) || undefined, involved_start: year(f.involved_start) || undefined, pause_start: year(f.pause_start) || undefined, pause_end: year(f.pause_end) || undefined, involved_end: year(f.involved_end) || undefined, check: f.check || undefined,
+    lead_end: year(f.lead_end) || undefined, milestones: f.milestones ? [].concat(f.milestones).map(String) : undefined, involved_start: year(f.involved_start) || undefined, pause_start: year(f.pause_start) || undefined, pause_end: year(f.pause_end) || undefined, involved_end: year(f.involved_end) || undefined, check: f.check || undefined,
   };
   if (!T.some(t => t.id === i.theme)) errors.push(`${file}: theme "${i.theme}" is not one of ${T.map(t => t.id).join(', ')}`);
   if (!i.start) errors.push(`${file}: start (a year) is missing`);
@@ -96,7 +96,9 @@ function band() {
   return `<div class="cat-band">${F.map(i => `<article class="th-${i.theme}"><p class="cat-meta">${years(i)}</p><h2>${name(i)}</h2><p>${esc(i.line)}</p><p class="cat-meta">${esc(i.role)}${noteLink(i)}</p></article>`).join('')}</div>`;
 }
 
-// ----- timeline rows. A bar is up to three segments: solid (leading it), light (less involved), dashed (carries on without me)
+// ----- timeline rows. A bar is made of segments: solid (leading it), light (less involved), dashed (an outline: it carries on without me),
+// gap (paused: nothing drawn). Widths use classes yrs1… (not w1…: Flowershow's own styles define .w1… as fixed widths and win).
+// Milestones (a published book, a launch) are diamonds on the bar.
 function segments(i) {
   const last = i.end || (i.status === 'complete' ? i.start : NOW);
   if (i.status !== 'independent') {
@@ -109,12 +111,13 @@ function segments(i) {
   const back = Math.min(Math.max(i.involved_start || lead, lead), inv); // a gap before coming back in a lesser role
   return [['solid', lead - i.start + 1], ['dashed', back - lead], ['light', inv - back], ['dashed', last - inv]].filter(s => s[1] > 0);
 }
-const row = i => `<div class="cat-row t${i.tier} th-${i.theme}"><span class="cat-label">${name(i)}</span><span class="cat-track"><span class="cat-bar y${i.start}">${segments(i).map(([k, w]) => `<i class="${k} w${w}"></i>`).join('')}</span></span></div>`;
+const miles = i => (i.milestones || []).map(m => { const k = String(m).match(/^(\d{4})\s*(.*)$/); return k ? { year: +k[1], label: k[2] || 'milestone' } : null; }).filter(Boolean);
+const row = i => `<div class="cat-row t${i.tier} th-${i.theme}"><span class="cat-label">${name(i)}</span><span class="cat-track"><span class="cat-bar y${i.start}">${segments(i).map(([k, w]) => `<i class="${k} yrs${w}"></i>`).join('')}</span>${miles(i).map(m => `<b class="cat-mile y${m.year}" title="${m.year}: ${esc(m.label)}"></b>`).join('')}</span></div>`;
 const axis = () => `<div class="cat-row cat-axis" aria-hidden="true"><span class="cat-label"></span><span class="cat-track">${[2005, 2010, 2015, 2020, 2025].filter(y => y >= Y0 && y <= NOW).map(y => `<b class="y${y}">${y}</b>`).join('')}</span></div>`;
 function timeline(full) {
   const F = I.filter(i => i.featured).sort((a, b) => a.start - b.start);
   const all = T.map(t => `<h3 class="th-${t.id}">${esc(t.title)}</h3>` + inTheme(t.id).sort((a, b) => a.start - b.start || a.tier - b.tier).map(row).join('')).join('');
-  const key = `<p class="cat-key"><span>${T.map(t => `<span class="th-${t.id}"><i class="solid"></i>${esc(t.title)}</span>`).join('')}</span><span><span><i class="solid"></i>leading it</span><span><i class="light"></i>less involved</span><span><i class="dashed"></i>carries on without me</span></span></p>`;
+  const key = `<p class="cat-key"><span>${T.map(t => `<span class="th-${t.id}"><i class="solid"></i>${esc(t.title)}</span>`).join('')}</span><span><span><i class="solid"></i>leading it</span><span><i class="light"></i>less involved</span><span><i class="dashed"></i>carries on without me</span><span><b class="cat-mile"></b>milestone (hover for what)</span></span></p>`;
   if (full) return `<div class="cat-time cat-open"><div class="cat-chart cat-full">${axis()}${all}</div>${key}</div>`;
   return `<div class="cat-time"><div class="cat-chart cat-short">${axis()}${F.map(row).join('')}</div><details><summary><span class="more">Show all ${I.length} on the timeline</span><span class="less">Show the ${nf} only</span></summary><div class="cat-chart cat-full">${axis()}${all}</div></details>${key}</div>`;
 }
@@ -173,7 +176,7 @@ function facts(i) {
   const kin = [i.from ? `Grew out of ${name(by[i.from])}.` : '', kids.length ? `Led to ${list(kids.map(name))}.` : ''].filter(Boolean).join(' ');
   const t = T.find(t => t.id === i.theme);
   const shot = i.shot && fs.existsSync(path.join(dir, 'catalog-assets', i.shot + '.webp')) ? `<img class="proj-shot" src="/projects/catalog-assets/${i.shot}.webp" alt="Screenshot of the ${esc(i.title)} site" loading="lazy">` : '';
-  return `<div class="proj th-${i.theme}">\n<p class="proj-meta"><span>${esc(i.role)}</span><span>${years(i)}</span><span>${state(i)}</span>${i.url ? `<span><a href="${i.url}">${esc(host(i.url))}</a></span>` : ''}</p>\n${kin ? `<p class="proj-kin">${kin}</p>\n` : ''}${shot ? shot + '\n' : ''}<p class="proj-back"><a href="/projects#${t.id}">${esc(t.title)}</a> · <a href="/projects">All projects</a></p>\n</div>`;
+  return `<div class="proj th-${i.theme}">\n<p class="proj-meta"><span>${esc(i.role)}</span><span>${years(i)}</span><span>${state(i)}</span>${miles(i).map(m => `<span>${esc(m.label)} ${m.year}</span>`).join('')}${i.url ? `<span><a href="${i.url}">${esc(host(i.url))}</a></span>` : ''}</p>\n${kin ? `<p class="proj-kin">${kin}</p>\n` : ''}${shot ? shot + '\n' : ''}<p class="proj-back"><a href="/projects#${t.id}">${esc(t.title)}</a> · <a href="/projects">All projects</a></p>\n</div>`;
 }
 for (const i of I) {
   const p = path.join(root, i.page.slice(1) + '.md'), A = '<!-- project:start -->', B = '<!-- project:end -->';
@@ -198,7 +201,7 @@ for (const f of EMBEDS) {
 const n = NOW - Y0 + 1;
 let css = `.catalog { --cat-n: ${n}; }\n`;
 css += Array.from({ length: n }, (_, k) => `.catalog .y${Y0 + k}{--s:${k}}`).join(' ') + '\n';
-css += Array.from({ length: n }, (_, k) => `.catalog .w${k + 1}{--w:${k + 1}}`).join(' ') + '\n';
+css += Array.from({ length: n }, (_, k) => `.catalog .yrs${k + 1}{--w:${k + 1}}`).join(' ') + '\n';
 const cssPath = path.join(root, 'custom.css');
 const src = fs.readFileSync(cssPath, 'utf8');
 const A = '/* catalog-years:start (generated by scripts/build-projects.mjs) */', B = '/* catalog-years:end */';

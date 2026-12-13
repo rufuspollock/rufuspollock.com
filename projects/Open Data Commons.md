@@ -10,6 +10,7 @@ status: independent
 homepage: https://opendatacommons.org/
 from: "Open Knowledge Foundation"
 tier: 2
+lead_end: 2015
 check: true
 tags: [project]
 ---

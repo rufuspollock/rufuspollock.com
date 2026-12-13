@@ -54,6 +54,7 @@ Write each field on one line as `key: value`. Put text in double quotes.
 | `involved_start` | no | For `status: independent`: the year Rufus came back in a lesser role, such as a board seat, after a gap. The bar is dashed between `lead_end` and this year. Leave out if there was no gap. |
 | `involved_end` | no | For `status: independent`: last year of lesser involvement. The bar is lighter until then and dashed after (the organisation carries on without him). With no `lead_end` either, the bar is solid for two years, then dashed. Example, Open Knowledge Foundation: `start: 2004`, `lead_end: 2015`, `involved_start: 2018`, `involved_end: 2020`. |
 | `pause_start`, `pause_end` | no | For a project that stopped and was picked up again: the last year before the pause and the year it resumed. Nothing is drawn in between. Example, Reports That Matter: `start: 2016`, `pause_start: 2018`, `pause_end: 2025`. Not used with `status: independent`. |
+| `milestones` | no | Moments worth marking on the bar, each a year then a few words: `["2018 published"]`. Shown as a diamond on the timeline (the words on hover) and in the facts block. |
 | `check` | no | Facts awaiting Rufus's confirmation. `true`: the years are an estimate, printed with "c."; role or lineage may be too. A list such as `[involved_end]` names the doubtful fields only (and is passed into `initiatives.json` as a list). Remove once confirmed. |
 | `slug` | no | Short id used in `initiatives.json` and by the home page chart. Defaults to the file name in lower case with hyphens. Set it only to keep an old id stable. |
 | `shot` | no | Name of a screenshot in `projects/catalog-assets/` (without `.webp`), shown on the project's page. |
@@ -72,6 +73,8 @@ Other frontmatter on a page (`created`, `tags`, `code`, anything else) is left a
 
 ## Style and preview
 
+- Timeline key: solid = leading it; faded = less involved (such as a board seat); dotted outline = it carries on without Rufus; blank = paused; diamond = milestone.
+- Bar widths use classes `yrs1…`, never `w1…`: Flowershow's own styles define `.w1`… as small fixed widths and override ours (this squashed every bar on the live site until 2026-12-13, while local previews looked right).
 - Styles: the CATALOG section of `custom.css` (scoped to `.catalog`) and the PROJECT PAGE FACTS section (scoped to `.proj`). No inline styles and no script (Flowershow's Markdown drops `style` attributes): bar positions come from classes `y2004…` and `w1…`. Theme colours are the `--th-*` variables.
 - Preview locally: wrap the body of `projects/index.md` in `<div class="rendered-mdx is-plain">` in an HTML file that links `/custom.css`, and serve the repo root.
 - Who owns what: the project data and the long-view chart belong to the catalog; the timeline page (now, recent, this year) embeds the chart. Agreed with Rufus 2026-12-11.
