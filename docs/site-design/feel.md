@@ -10,6 +10,8 @@ Who he is being, said once. A candidate in his first person, as the site would s
 
 Shorter: **"Making sense of how we change, and helping it happen."**
 
+Rufus (2026-12-13): "plain. doesn't have any sharpness. but ok… doesn't have any zest like we had before. E.g. sense making who fixes the kitchen sink has some zest to it." So: keep looking for a sentence with the zest of the phrase. He also said the question underneath "is also a good place to start".
+
 ## The feel
 
 - **Phrase:** "A sense maker who also fixes the kitchen sink." Alternatives: "Vision, and the work of getting there." / "Rigour, warmth and rolled-up sleeves." Rufus's longer form: "A sense maker with rigour who also fixes the kitchen sink. A visionary of a wiser world, plus the pragmatics of getting there."
