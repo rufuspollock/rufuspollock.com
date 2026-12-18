@@ -15,7 +15,7 @@ TINT, GREY, RULE = "#fbdbdb", "#8a847a", "#e0dacf"
 LW, LW2 = 4, 2
 TITLE, SUBTITLE, LABEL, SECOND, TAG = 46, 28, 29, 26, 21
 W, H = 1600, 1010
-X0, X1, BASE, TOP = M, 1300, 800, 250          # plot area; labels sit to the right of X1
+X0, X1, BASE, TOP = M, 1260, 800, 250          # plot area; labels sit to the right of X1
 PH = BASE - TOP
 
 
